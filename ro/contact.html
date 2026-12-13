@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact · Scările gheții</title>
+<meta name="description" content="Scrieți autorului Scărilor gheții: întrebări, corecturi, surse de date sau idei pentru scări noi. Mesajele sunt trimise prin e-mail, iar adresa autorului nu este afișată pe pagină.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;600&family=Unbounded:wght@600&display=swap" rel="stylesheet">
+<link rel="alternate" hreflang="ro" href="contact.html">
+<link rel="icon" href="../assets/img/ice-cube.svg" type="image/svg+xml">
+<link rel="icon" href="../assets/img/ice-cube-180.png" sizes="180x180">
+<link rel="stylesheet" href="../assets/ice.css?v=19">
+<style>
+.contact-form{display:grid;gap:14px;max-width:560px;margin-top:8px}
+.contact-form label{display:grid;gap:6px;font-weight:600}
+.contact-form input,.contact-form textarea{font:inherit;font-weight:400;padding:10px 12px;border-radius:8px;border:1px solid rgba(127,227,255,.45);background:rgba(255,255,255,.06);color:inherit}
+.contact-form textarea{min-height:160px;resize:vertical}
+.contact-form button{justify-self:start;font:inherit;font-weight:600;padding:10px 22px;border-radius:999px;border:0;cursor:pointer;background:#7fe3ff;color:#04121a}
+.contact-form button:disabled{opacity:.6;cursor:wait}
+.contact-form .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.contact-note{font-size:.95em;opacity:.85}
+#sent{display:none;padding:12px 16px;border-radius:8px;background:rgba(127,227,255,.15)}
+</style>
+</head>
+<body>
+
+<header class="band deep"><div class="wrap">
+<div class="topbar"><nav class="langs" aria-label="Language"><a href="../en/index.html" lang="en">EN</a><a href="../fr/index.html" hreflang="fr" lang="fr">FR</a><a href="contact.html" aria-current="page" hreflang="ro" lang="ro">RO</a><a href="../ru/index.html" hreflang="ru" lang="ru">RU</a></nav><span class="status" id="status" role="status" aria-live="polite"><span class="pulse"></span><span id="statusText">Service available</span></span></div>
+<p class="crumb"><a href="index.html">← Toate scările gheții</a></p>
+<h1>Contact</h1>
+<p class="lede">Întrebări, corecturi ale unei valori sau ale unei referințe, surse de date sau idei pentru scări noi: scrieți aici. Mesajul ajunge la autor prin e-mail. Adresa dumneavoastră este necesară doar dacă doriți un răspuns.</p>
+</div></header>
+
+<main>
+<section class="band"><div class="wrap prose">
+<div id="sent" role="status">Mulțumim. Mesajul a fost trimis.</div>
+
+<form id="contact" class="contact-form" action="https://formspree.io/f/meakgear" method="POST">
+<input type="hidden" name="_subject" value="Ice scales: message from the site">
+<input type="hidden" name="_next" value="contact.html?sent=1">
+<label>Nume
+<input type="text" name="name" autocomplete="name" maxlength="120">
+</label>
+<label>E-mailul dumneavoastră (opțional, pentru răspuns)
+<input type="email" name="email" autocomplete="email" maxlength="200">
+</label>
+<label>Mesaj
+<textarea name="message" required maxlength="5000"></textarea>
+</label>
+<p class="hp" aria-hidden="true"><label>Lăsați acest câmp gol<input type="text" name="website" tabindex="-1" autocomplete="off"></label></p>
+<button type="submit">Trimite mesajul</button>
+<p class="contact-note">Adresa autorului nu este publicată pe acest site. Mesajele sunt folosite doar pentru a vă răspunde și pentru a îmbunătăți scările.</p>
+</form>
+</div></section>
+</main>
+
+<footer class="band deep"><div class="wrap">
+<p><a href="index.html">← Toate scările gheții</a> · <a href="phases.html">Harta ghețurilor</a> · <a href="guests.html">Oaspeții gheții</a> · <a href="nucleation.html">Cine pornește gheața</a></p>
+</div></footer>
+
+<script>
+(function(){
+  if (/[?&]sent=1/.test(location.search)) {
+    document.getElementById('sent').style.display = 'block';
+  }
+  var f = document.getElementById('contact');
+  f.addEventListener('submit', function(){
+    var b = f.querySelector('button');
+    b.disabled = true; b.textContent = 'Se trimite…';
+  });
+})();
+</script>
+<script src="../assets/status.js?v=19"></script>
+</body>
+</html>

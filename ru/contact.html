@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Контакты · Шкалы льда</title>
+<meta name="description" content="Напишите автору «Шкал льда»: вопросы, исправления, источники данных или идеи для новых шкал. Сообщения отправляются по электронной почте, адрес автора на странице не показан.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;600&family=Unbounded:wght@600&display=swap" rel="stylesheet">
+<link rel="alternate" hreflang="ru" href="contact.html">
+<link rel="icon" href="../assets/img/ice-cube.svg" type="image/svg+xml">
+<link rel="icon" href="../assets/img/ice-cube-180.png" sizes="180x180">
+<link rel="stylesheet" href="../assets/ice.css?v=19">
+<style>
+.contact-form{display:grid;gap:14px;max-width:560px;margin-top:8px}
+.contact-form label{display:grid;gap:6px;font-weight:600}
+.contact-form input,.contact-form textarea{font:inherit;font-weight:400;padding:10px 12px;border-radius:8px;border:1px solid rgba(127,227,255,.45);background:rgba(255,255,255,.06);color:inherit}
+.contact-form textarea{min-height:160px;resize:vertical}
+.contact-form button{justify-self:start;font:inherit;font-weight:600;padding:10px 22px;border-radius:999px;border:0;cursor:pointer;background:#7fe3ff;color:#04121a}
+.contact-form button:disabled{opacity:.6;cursor:wait}
+.contact-form .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.contact-note{font-size:.95em;opacity:.85}
+#sent{display:none;padding:12px 16px;border-radius:8px;background:rgba(127,227,255,.15)}
+</style>
+</head>
+<body>
+
+<header class="band deep"><div class="wrap">
+<div class="topbar"><nav class="langs" aria-label="Language"><a href="../en/index.html" lang="en">EN</a><a href="../fr/index.html" hreflang="fr" lang="fr">FR</a><a href="../ro/index.html" hreflang="ro" lang="ro">RO</a><a href="contact.html" aria-current="page" hreflang="ru" lang="ru">RU</a></nav><span class="status" id="status" role="status" aria-live="polite"><span class="pulse"></span><span id="statusText">Service available</span></span></div>
+<p class="crumb"><a href="index.html">← Все шкалы льда</a></p>
+<h1>Контакты</h1>
+<p class="lede">Вопросы, исправления значения или источника, данные или идеи для новых шкал: пишите здесь. Сообщение отправляется автору по электронной почте. Ваш адрес нужен только если вы хотите получить ответ.</p>
+</div></header>
+
+<main>
+<section class="band"><div class="wrap prose">
+<div id="sent" role="status">Спасибо. Сообщение отправлено.</div>
+
+<form id="contact" class="contact-form" action="https://formspree.io/f/meakgear" method="POST">
+<input type="hidden" name="_subject" value="Ice scales: message from the site">
+<input type="hidden" name="_next" value="contact.html?sent=1">
+<label>Имя
+<input type="text" name="name" autocomplete="name" maxlength="120">
+</label>
+<label>Ваша почта (необязательно, для ответа)
+<input type="email" name="email" autocomplete="email" maxlength="200">
+</label>
+<label>Сообщение
+<textarea name="message" required maxlength="5000"></textarea>
+</label>
+<p class="hp" aria-hidden="true"><label>Оставьте это поле пустым<input type="text" name="website" tabindex="-1" autocomplete="off"></label></p>
+<button type="submit">Отправить сообщение</button>
+<p class="contact-note">Адрес автора на сайте не публикуется. Сообщения используются только для ответа и для улучшения шкал.</p>
+</form>
+</div></section>
+</main>
+
+<footer class="band deep"><div class="wrap">
+<p><a href="index.html">← Все шкалы льда</a> · <a href="phases.html">Карта льдов</a> · <a href="guests.html">Гости льда</a> · <a href="nucleation.html">Кто запускает лёд</a></p>
+</div></footer>
+
+<script>
+(function(){
+  if (/[?&]sent=1/.test(location.search)) {
+    document.getElementById('sent').style.display = 'block';
+  }
+  var f = document.getElementById('contact');
+  f.addEventListener('submit', function(){
+    var b = f.querySelector('button');
+    b.disabled = true; b.textContent = 'Отправка…';
+  });
+})();
+</script>
+<script src="../assets/status.js?v=19"></script>
+</body>
+</html>
