@@ -1,0 +1,34 @@
+# Ice scales (Шкалы льда)
+
+> An interactive reference of 32 scales for water and ice: pressure, temperature (including negative kelvins), speed, gravity, electric and magnetic fields, observation time and cosmic time, cooling and heating rates, compression and growth, the path of making ice, solutions and dopants, guest molecules in clathrate hydrates, quantum effects, size, confinement in pores, milling, shear, vibrations, radiation, light, nucleation (what starts ice), antifreeze proteins, snowflake habit, surface melting, snow metamorphism, stacking (cubicity), glacier depth and altitude. Each scale has labelled points with years and references; a map of all known ice phases (Ih to XXII, amorphous ices, clathrates and filled ices) shows where pressure–temperature–composition conditions were explored experimentally; a page lists guests of clathrate hydrates and a page on ice nucleation.
+
+The site is available in English, French, Romanian and Russian. Each page has the same content in each language; the English front page is the default.
+
+Numbers are orders of magnitude and estimates from papers and reviews; points drawn with hollow markers are calculations, models or hypotheses.
+
+## English
+- [Front page: 32 scales](https://icexxiii.github.io/en/index.html)
+- [Ice map: phases, pressure × temperature, 3D lattices](https://icexxiii.github.io/en/phases.html)
+- [Ice guests: clathrate hydrates, 76 substances](https://icexxiii.github.io/en/guests.html)
+- [What starts ice: nucleation, antifreeze proteins, sound](https://icexxiii.github.io/en/nucleation.html)
+
+## Français
+- [Échelles de la glace](https://icexxiii.github.io/fr/index.html)
+- [Carte des glaces](https://icexxiii.github.io/fr/phases.html)
+- [Invités de la glace](https://icexxiii.github.io/fr/guests.html)
+- [Ce qui déclenche la glace](https://icexxiii.github.io/fr/nucleation.html)
+
+## Română
+- [Scările gheții](https://icexxiii.github.io/ro/index.html)
+- [Harta ghețurilor](https://icexxiii.github.io/ro/phases.html)
+- [Oaspeții gheții](https://icexxiii.github.io/ro/guests.html)
+- [Cine pornește gheața](https://icexxiii.github.io/ro/nucleation.html)
+
+## Русский
+- [Шкалы льда](https://icexxiii.github.io/ru/index.html)
+- [Карта льдов](https://icexxiii.github.io/ru/phases.html)
+- [Гости льда](https://icexxiii.github.io/ru/guests.html)
+- [Что запускает лёд](https://icexxiii.github.io/ru/nucleation.html)
+
+## Optional
+- [Sitemap](https://icexxiii.github.io/sitemap.xml)
