@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Кто запускает лёд</title>
+<meta name="description" content="Страница о зарождении льда: почему чистая вода переохлаждается до −38 °C и ниже, какие частицы запускают замерзание — бактерии, грибы, иодид серебра, полевой шпат, пыль, сажа, — сколько таких частиц в воздухе и какие белки, наоборот, не дают льду расти. Шкалы температуры, концентрации и теплового гистерезиса с пояснениями.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;600&family=Unbounded:wght@600&display=swap" rel="stylesheet">
+<link rel="alternate" hreflang="ru" href="nucleation.html">
+<link rel="alternate" hreflang="en" href="../en/nucleation.html">
+<link rel="alternate" hreflang="fr" href="../fr/nucleation.html">
+<link rel="stylesheet" href="../assets/ice.css?v=17">
+</head>
+<body>
+
+<header class="band deep"><div class="wrap">
+<div class="topbar"><nav class="langs" aria-label="Язык"><a href="../en/nucleation.html" hreflang="en" lang="en">EN</a><a href="../fr/nucleation.html" hreflang="fr" lang="fr">FR</a><a href="nucleation.html" aria-current="page" lang="ru">RU</a></nav><span class="status" id="status" role="status" aria-live="polite"><span class="pulse"></span><span id="statusText">Service available</span></span></div>
+<p class="crumb"><a href="./">← Все шкалы льда</a></p>
+<h1>Кто запускает лёд</h1>
+<p class="lede">Ноль градусов — это температура, при которой лёд тает, но не обязательно та, при которой вода замерзает. Чтобы замёрзнуть, воде нужен зародыш, и кто его подставит — бактерия, минерал или случай, — решает, замёрзнет она при −2 °C или при −40 °C. Наведи на точку или строку, чтобы связать их, нажми — чтобы увидеть решётку.</p>
+<div class="pages"><a href="#how">Как это работает</a><a href="#nucall">Все запалы</a><a href="#inp">Сколько их в воздухе</a><a href="#afp">Тормоза</a><a href="#sound">Звук</a></div>
+</div></header>
+
+<main>
+<section class="band" id="how"><div class="wrap prose">
+<h2>Как это работает</h2>
+<p>В переохлаждённой воде то и дело собираются крошечные ледяные кластеры, но маленький кластер невыгоден: у него слишком много поверхности, и он растворяется обратно. Расти может только зародыш больше критического — при −10 °C это десятки тысяч молекул, около −38 °C уже сотни. Пока такой зародыш случайно не соберётся, вода остаётся жидкой. Это гомогенное зарождение, и в чистых микрокаплях оно наступает около −38 °C.</p>
+<p>Посторонняя поверхность облегчает задачу: если на ней молекулы воды стоят почти как в слое льда, зародышу не нужно собираться с нуля. Хороший шаблон похож на лёд расстоянием между атомами (иодид серебра), расположением гидроксильных групп (полевой шпат, монослои спиртов) или белками, выстроенными в длинные ряды (бактерии). Важны и мелочи рельефа: ступеньки, трещины и поры, где вода уже собрана в кучку.</p>
+<h3>Обратная задача</h3>
+<p>Жизни лёд внутри клеток опасен, поэтому одни организмы прячут запалы и переохлаждаются, другие запускают лёд пораньше и снаружи клеток, третьи делают белки-антифризы, которые садятся на грани кристалла и не дают ему расти. Эти тормоза — на последней шкале.</p>
+</div></section>
+
+<section data-scale="nucall"></section>
+<section data-scale="inp"></section>
+<section data-scale="afp"></section>
+
+<section class="band" id="sound"><div class="wrap">
+<h2>Звук и замерзание</h2>
+<p class="lede">Звук не меняет саму решётку: при обычном давлении вода и под ультразвуком замерзает в обычный лёд Ih. Зато звук решает, когда начнётся замерзание, сколько будет кристаллов и какого они будут размера, а в стоячей волне ещё и где окажутся частицы в замёрзшей смеси. Это используют при заморозке продуктов, сушке лекарств замораживанием и изготовлении пористых материалов.</p>
+<ul class="sndl" id="sndl"></ul>
+</div></section>
+</main>
+
+<footer class="band deep"><div class="wrap">
+<p>Температуры начала замерзания — типичные значения из лабораторных и полевых измерений; у одного и того же вещества они сильно зависят от размера и числа частиц. Полые точки — оценки и обобщения.</p>
+<p><a href="./">← Все шкалы льда</a> · <a href="phases.html">Карта льдов</a> · <a href="guests.html">Гости льда</a></p>
+</div></footer>
+
+<script src="../assets/scales.js?v=17"></script>
+<script src="../assets/data-phases.js?v=17"></script>
+<script src="../assets/lattice.js?v=17"></script>
+<script src="../assets/data-more.js?v=17"></script>
+<script src="../assets/data-nuc.js?v=17"></script>
+<script src="../assets/sound.js?v=17"></script>
+<script>ICE.render()</script>
+<script src="../assets/status.js?v=17"></script>
+</body>
+</html>

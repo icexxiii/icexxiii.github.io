@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ice map</title>
+<meta name="description" content="A map of all discovered ices and hydrates: a pressure × temperature table for six composition layers and the same block in 3D, marking where there are many experiments, where few and where none at all. Every ice opens as a 3D lattice built from diffraction data; ices with pharmaceutical uses are highlighted in pink.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;600&family=Unbounded:wght@600&display=swap" rel="stylesheet">
+<link rel="alternate" hreflang="ru" href="../ru/phases.html">
+<link rel="alternate" hreflang="en" href="../en/phases.html">
+<link rel="alternate" hreflang="fr" href="../fr/phases.html">
+<link rel="stylesheet" href="../assets/ice.css?v=17">
+</head>
+<body>
+
+<header class="band deep"><div class="wrap">
+<div class="topbar"><nav class="langs" aria-label="Language"><a href="phases.html" aria-current="page" lang="en">EN</a><a href="../fr/phases.html" hreflang="fr" lang="fr">FR</a><a href="../ru/phases.html" hreflang="ru" lang="ru">RU</a></nav><span class="status" id="status" role="status" aria-live="polite"><span class="pulse"></span><span id="statusText">Service available</span></span></div>
+<p class="crumb"><a href="index.html">← All ice scales</a></p>
+<div class="hero">
+<div>
+<h1>Ice map</h1>
+<p class="lede">Ices I to XXII (two groups claim the number XXII), plastic ice VII, four amorphous ices, clathrates and filled ices: where in pressure, temperature and composition they were found, and where experiment has not yet reached. Click any ice to open its lattice in 3D, built from diffraction data.</p>
+<p class="key">■ many experiments &nbsp; □ a few experiments &nbsp; ▨ no experiments &nbsp; <span class="pk">●</span> pharmaceutical use &nbsp; <span class="nxk">✦</span> the next ice may be here</p>
+<div class="pages"><a href="#disc">Discoveries by year</a><a href="#diag">Up to 3 GPa</a><a href="#table">2D table</a><a href="#cube">3D block</a><a href="#gaps">Blank spots</a><a href="#next">The next ice</a><a href="#pharma">Pharmaceutics</a></div>
+</div>
+<figure><svg id="hero3d" tabindex="0" role="img" aria-label="Lattice of ordinary ice Ih, rotating; click to open"></svg>
+<figcaption>Ice Ih: 72 molecules, neutron diffraction on D₂O (Leadbetter et al., 1985). Click to open.</figcaption></figure>
+</div>
+</div></header>
+
+<main>
+<section data-scale="disc" id="disc"></section>
+
+<section class="band" id="diag"><div class="wrap">
+<h2>The familiar corner of the map: up to 3 GPa</h2>
+<p class="lede">The classic phase diagram of water, as textbooks draw it. It is the lower left corner of the big table below: pressure up to 3 GPa, temperature up to 420 K. Green marks ices with disordered hydrogens, hatching ices with ordered ones.</p>
+<figure class="diag"><div class="paper"><svg width="100%" focusable="false" viewBox="0 0 680 490" role="img" xmlns="http://www.w3.org/2000/svg">
+<title>Ice phase diagram up to 3 GPa</title>
+<desc>A schematic map of the stable phases of water at 0–3 GPa and 0–420 K. Phases with disordered hydrogens (Ih, III, V, VI, VII) and ordered ones (XI, II, XV, VIII) have different colours; the dashed line is room temperature.</desc>
+<defs>
+<pattern id="dg-hatch" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="7" stroke="#7F77DD" stroke-width="1" stroke-opacity="0.4"/></pattern>
+<mask id="dg-gaps" maskUnits="userSpaceOnUse" x="-68" y="-49" width="816" height="588"><rect x="-68" y="-49" width="816" height="588" fill="white"/><rect x="208.2375030517578" y="85.4000015258789" width="83.5250015258789" height="19.199999809265137" fill="black" rx="2"/><rect x="79.8812484741211" y="244.60000610351562" width="20.237500190734863" height="20.80000114440918" fill="black" rx="2"/><rect x="79.1875" y="359.6000061035156" width="21.625" height="20.80000114440918" fill="black" rx="2"/><rect x="110.2750015258789" y="113.5999984741211" width="19.449999809265137" height="20.80000114440918" fill="black" rx="2"/><rect x="160.03125" y="177.60000610351562" width="17.9375" height="20.80000114440918" fill="black" rx="2"/><rect x="155.18125915527344" y="309.6000061035156" width="15.637500286102295" height="20.80000114440918" fill="black" rx="2"/><rect x="319.125" y="199.60000610351562" width="21.75" height="20.80000114440918" fill="black" rx="2"/><rect x="276.1312561035156" y="334.6000061035156" width="27.73750114440918" height="20.80000114440918" fill="black" rx="2"/><rect x="500.3125" y="289.6000061035156" width="29.375" height="20.80000114440918" fill="black" rx="2"/><rect x="567.21875" y="107.5999984741211" width="25.5625" height="20.80000114440918" fill="black" rx="2"/><rect x="62.212501525878906" y="407.3999938964844" width="15.575000286102295" height="19.199999809265137" fill="black" rx="2"/><rect x="152.16250610351562" y="407.3999938964844" width="25.67500114440918" height="19.199999809265137" fill="black" rx="2"/><rect x="253.55624389648438" y="407.3999938964844" width="12.887500286102295" height="19.199999809265137" fill="black" rx="2"/><rect x="343.35626220703125" y="407.3999938964844" width="23.287500381469727" height="19.199999809265137" fill="black" rx="2"/><rect x="442.3374938964844" y="407.3999938964844" width="15.325000286102295" height="19.199999809265137" fill="black" rx="2"/><rect x="532.1375122070312" y="407.3999938964844" width="25.725000381469727" height="19.199999809265137" fill="black" rx="2"/><rect x="632.2937622070312" y="407.3999938964844" width="15.412499904632568" height="19.199999809265137" fill="black" rx="2"/><rect x="229.3937530517578" y="427.3999938964844" width="251.21250915527344" height="19.199999809265137" fill="black" rx="2"/><rect x="48.42499923706055" y="390.3999938964844" width="15.575000286102295" height="19.199999809265137" fill="black" rx="2"/><rect x="35.97500228881836" y="304.3999938964844" width="28.024999618530273" height="19.199999809265137" fill="black" rx="2"/><rect x="33.53750228881836" y="219.40000915527344" width="30.462499618530273" height="19.199999809265137" fill="black" rx="2"/><rect x="33.4375" y="133.40000915527344" width="30.5625" height="19.199999809265137" fill="black" rx="2"/><rect x="33.10000228881836" y="47.400001525878906" width="30.899999618530273" height="19.199999809265137" fill="black" rx="2"/><rect x="66" y="14.399999618530273" width="99.5" height="19.199999809265137" fill="black" rx="2"/><rect x="86" y="452.3999938964844" width="126.6624984741211" height="19.199999809265137" fill="black" rx="2"/><rect x="256" y="452.3999938964844" width="149.5500030517578" height="19.199999809265137" fill="black" rx="2"/><rect x="459" y="452.3999938964844" width="150.6875" height="19.199999809265137" fill="black" rx="2"/></mask></defs>
+<path d="M70 40 L70 166 L89 174 L110 185 L136.5 180 L190 166 L260 143 L355 121 L491 96 L553 74 L640 47 L640 40 Z" fill="#378ADD" fill-opacity="0.12" stroke="none"/>
+<text x="250" y="95" text-anchor="middle" dominant-baseline="central" font-size="12" class="dg-m">liquid water</text>
+<g>
+<path d="M70 166 L89 174 L110 185 L110.5 196 L110 338 L70 338 Z" fill="#1D9E75" fill-opacity="0.2" stroke-width="0.6" class="dg-s"/>
+<text x="90" y="255" text-anchor="middle" dominant-baseline="central" font-size="14" font-weight="500" class="dg-i">Ih</text>
+</g>
+<g>
+<path d="M70 338 L110 338 L110 400 L70 400 Z" fill="#7F77DD" fill-opacity="0.2" stroke-width="0.6" class="dg-s"/>
+<path d="M70 338 L110 338 L110 400 L70 400 Z" fill="url(#dg-hatch)" stroke="none"/>
+<text x="90" y="370" text-anchor="middle" dominant-baseline="central" font-size="14" font-weight="500" class="dg-i">XI</text>
+</g>
+<g>
+<path d="M110 185 L136.5 180 L135.5 187 L110.5 196 Z" fill="#1D9E75" fill-opacity="0.2" stroke-width="0.6" class="dg-s"/>
+<line x1="122" y1="186" x2="120" y2="134" mask="url(#dg-gaps)" stroke-width="0.5" stroke-dasharray="4 3" class="dg-l"/>
+<text x="120" y="124" text-anchor="middle" dominant-baseline="central" font-size="14" font-weight="500" class="dg-i">III</text>
+</g>
+<g>
+<path d="M136.5 180 L190 166 L188 213 L135.5 187 Z" fill="#1D9E75" fill-opacity="0.2" stroke-width="0.6" class="dg-s"/>
+<text x="169" y="188" text-anchor="middle" dominant-baseline="central" font-size="14" font-weight="500" class="dg-i">V</text>
+</g>
+<g>
+<path d="M110.5 196 L135.5 187 L188 213 L212.5 288.6 L222 400 L110 400 L110 338 Z" fill="#7F77DD" fill-opacity="0.2" stroke-width="0.6" class="dg-s"/>
+<path d="M110.5 196 L135.5 187 L188 213 L212.5 288.6 L222 400 L110 400 L110 338 Z" fill="url(#dg-hatch)" stroke="none"/>
+<text x="163" y="320" text-anchor="middle" dominant-baseline="central" font-size="14" font-weight="500" class="dg-i">II</text>
+</g>
+<g>
+<path d="M190 166 L260 143 L355 121 L491 96 L469 162 L374 288.6 L212.5 288.6 L188 213 Z" fill="#1D9E75" fill-opacity="0.2" stroke-width="0.6" class="dg-s"/>
+<text x="330" y="210" text-anchor="middle" dominant-baseline="central" font-size="14" font-weight="500" class="dg-i">VI</text>
+</g>
+<g>
+<path d="M212.5 288.6 L374 288.6 L355 400 L222 400 Z" fill="#7F77DD" fill-opacity="0.2" stroke-width="0.6" class="dg-s"/>
+<path d="M212.5 288.6 L374 288.6 L355 400 L222 400 Z" fill="url(#dg-hatch)" stroke="none"/>
+<text x="290" y="345" text-anchor="middle" dominant-baseline="central" font-size="14" font-weight="500" class="dg-i">XV</text>
+</g>
+<g>
+<path d="M374 288.6 L469 162 L640 166 L640 400 L355 400 Z" fill="#7F77DD" fill-opacity="0.2" stroke-width="0.6" class="dg-s"/>
+<path d="M374 288.6 L469 162 L640 166 L640 400 L355 400 Z" fill="url(#dg-hatch)" stroke="none"/>
+<text x="515" y="300" text-anchor="middle" dominant-baseline="central" font-size="14" font-weight="500" class="dg-i">VIII</text>
+</g>
+<g>
+<path d="M469 162 L491 96 L553 74 L640 47 L640 166 Z" fill="#1D9E75" fill-opacity="0.2" stroke-width="0.6" class="dg-s"/>
+<text x="580" y="118" text-anchor="middle" dominant-baseline="central" font-size="14" font-weight="500" class="dg-i">VII</text>
+</g>
+<line x1="70" y1="149" x2="640" y2="149" stroke-width="1" stroke-dasharray="4 4" class="dg-s"/>
+<line x1="70" y1="400" x2="640" y2="400" stroke-width="0.8" class="dg-s"/>
+<line x1="70" y1="40" x2="70" y2="400" stroke-width="0.8" class="dg-s"/>
+<g stroke-width="0.8" class="dg-s">
+<line x1="70" y1="400" x2="70" y2="405" stroke-width="0.8" class="dg-s"/><line x1="165" y1="400" x2="165" y2="405" stroke-width="0.8" class="dg-s"/><line x1="260" y1="400" x2="260" y2="405" stroke-width="0.8" class="dg-s"/><line x1="355" y1="400" x2="355" y2="405" stroke-width="0.8" class="dg-s"/><line x1="450" y1="400" x2="450" y2="405" stroke-width="0.8" class="dg-s"/><line x1="545" y1="400" x2="545" y2="405" stroke-width="0.8" class="dg-s"/><line x1="640" y1="400" x2="640" y2="405" stroke-width="0.8" class="dg-s"/>
+<line x1="65" y1="400" x2="70" y2="400" stroke-width="0.8" class="dg-s"/><line x1="65" y1="314" x2="70" y2="314" stroke-width="0.8" class="dg-s"/><line x1="65" y1="229" x2="70" y2="229" stroke-width="0.8" class="dg-s"/><line x1="65" y1="143" x2="70" y2="143" stroke-width="0.8" class="dg-s"/><line x1="65" y1="57" x2="70" y2="57" stroke-width="0.8" class="dg-s"/>
+</g>
+<text x="70" y="417" text-anchor="middle" dominant-baseline="central" font-size="12" class="dg-m">0</text>
+<text x="165" y="417" text-anchor="middle" dominant-baseline="central" font-size="12" class="dg-m">0.5</text>
+<text x="260" y="417" text-anchor="middle" dominant-baseline="central" font-size="12" class="dg-m">1</text>
+<text x="355" y="417" text-anchor="middle" dominant-baseline="central" font-size="12" class="dg-m">1.5</text>
+<text x="450" y="417" text-anchor="middle" dominant-baseline="central" font-size="12" class="dg-m">2</text>
+<text x="545" y="417" text-anchor="middle" dominant-baseline="central" font-size="12" class="dg-m">2.5</text>
+<text x="640" y="417" text-anchor="middle" dominant-baseline="central" font-size="12" class="dg-m">3</text>
+<text x="355" y="437" text-anchor="middle" dominant-baseline="central" font-size="12" class="dg-m">pressure, GPa (1 GPa ≈ 10,000 atmospheres)</text>
+<text x="60" y="400" text-anchor="end" dominant-baseline="central" font-size="12" class="dg-m">0</text>
+<text x="60" y="314" text-anchor="end" dominant-baseline="central" font-size="12" class="dg-m">100</text>
+<text x="60" y="229" text-anchor="end" dominant-baseline="central" font-size="12" class="dg-m">200</text>
+<text x="60" y="143" text-anchor="end" dominant-baseline="central" font-size="12" class="dg-m">300</text>
+<text x="60" y="57" text-anchor="end" dominant-baseline="central" font-size="12" class="dg-m">400</text>
+<text x="70" y="24" text-anchor="start" dominant-baseline="central" font-size="12" class="dg-m">temperature, K</text>
+<rect x="70" y="455" width="14" height="14" rx="3" fill="#1D9E75" fill-opacity="0.25" stroke-width="0.5" class="dg-s"/>
+<text x="90" y="462" dominant-baseline="central" font-size="12" class="dg-m">hydrogens disordered</text>
+<rect x="240" y="455" width="14" height="14" rx="3" fill="#7F77DD" fill-opacity="0.25" stroke-width="0.5" class="dg-s"/>
+<rect x="240" y="455" width="14" height="14" rx="3" fill="url(#dg-hatch)" stroke="none"/>
+<text x="260" y="462" dominant-baseline="central" font-size="12" class="dg-m">hydrogens ordered</text>
+<line x1="425" y1="462" x2="455" y2="462" stroke-width="1" stroke-dasharray="4 4" class="dg-s"/>
+<text x="463" y="462" dominant-baseline="central" font-size="12" class="dg-m">room temperature</text>
+</svg></div>
+<figcaption>The phase boundaries in this sketch are approximate. <a href="../assets/img/ice-phases-3gpa.en.svg?v=17">Open the full picture</a></figcaption></figure>
+</div></section>
+
+<section class="band" id="table"><div class="wrap">
+<h2>Pressure × temperature: where people have looked</h2>
+<p class="lede">Each cell is a range of pressure and temperature. The colour says how many experiments there are, the badges which ices were found. The tabs switch the composition layer: pure water, trace dopants, solutions, clathrates and guest-rich hydrates. Cell boundaries are coarse: a phase boundary can run through a single cell.</p>
+<div class="tabs" id="ptabs" role="group" aria-label="Composition layer"></div>
+<div class="legend"><span><i class="sw c2"></i>many experiments</span><span><i class="sw c1"></i>a few experiments</span><span><i class="sw c0"></i>no experiments</span>
+<span><span class="chip k-st">VII</span>stable</span><span><span class="chip k-ord">XI</span>ordered</span><span><span class="chip k-mt">IV</span>metastable</span><span><span class="chip k-si">XVIII</span>superionic</span><span><span class="chip k-hyd">sI</span>hydrate</span><span><span class="chip k-th">Pbca</span>calculation only</span><span><span class="chip k-st ph">Ih</span>pharmaceutics</span><span><span class="chip nx">✦</span>the next ice may be here</span><span>dotted: few experiments</span></div>
+<p class="stats" id="ptstat"></p>
+<div class="ptw" id="ptw"></div>
+</div></section>
+
+<section class="band" id="cube"><div class="wrap">
+<h2>The same block in 3D: pressure × temperature × composition</h2>
+<p class="lede">The third axis is the share of what has been added to water: from pure water to hydrates with as many guests as water molecules. Solid cubes have been studied, dashed ones only calculated, empty space means nobody has looked. The current layer is bright, the others transparent. Drag to rotate; click a cube to see its cell.</p>
+<div class="tabs"><button type="button" class="tgl" id="tgHoles">Show gaps</button><button type="button" class="tgl" id="tgPh">Highlight pharma</button><button type="button" class="tgl" id="tgNx">Where to expect a new ice</button></div>
+<div class="cube"><svg id="cube3d" role="img" aria-label="Three-dimensional table: pressure, temperature and composition"></svg></div>
+<div class="card" id="cubecard" aria-live="polite"></div>
+<p class="stats" id="allstat"></p>
+</div></section>
+
+<section class="band" id="gaps"><div class="wrap">
+<h2>Where experiment has not reached yet</h2>
+<ul class="gaps">
+<li><b>Ice under tension</b>Only liquid water has been stretched, down to −140 MPa in microinclusions. For ice at negative pressure there are only calculations: empty clathrates XVI and sH, “ice 0”, ultralight aeroices.</li>
+<li><b>Cold and above 0.43 TPa</b>Static anvils have reached ≈0.43 TPa: that is how ice XXII was found in 2026. Shock waves at such compression heat water by thousands of degrees. The next ices, Pbca and P2₁/c, exist only in calculations.</li>
+<li><b>Everything above 1 TPa</b>Not a single experiment. Calculations promise ices built of chains and layers, superionic phases and, above 5 TPa, the break-up of water into other compounds of hydrogen and oxygen.</li>
+<li><b>0.2–2 GPa at 1500–6000 K</b>Too hot for heated anvils, while a shock wave at such weak compression hardly heats at all. Water here is almost unexplored.</li>
+<li><b>Dopants under high pressure</b>Above 10 GPa only salt in ice VII and methane and hydrogen hydrates have been studied. How ordering dopants (KOH, HCl) behave in ices VII, VIII and X is almost unknown.</li>
+<li><b>The “no man’s land” of supercooled water</b>Between −113 and −41 °C at ordinary pressure liquid water crystallises within microseconds. The first direct measurements there came only in 2017–2020, with laser pulses.</li>
+</ul>
+</div></section>
+
+<section class="band" id="next"><div class="wrap">
+<h2><span class="nxk">✦</span> The next ice may be here</h2>
+<p class="lede">The number XXII is already taken, twice in fact: in 2025 a Tokyo group used it in a preprint for a metastable ice of 304 molecules, and in 2026 an Edinburgh group used it in Nature Materials for an ice above 308 GPa. The Tokyo group also named an ordered version of ice XXI as XXIII. So the next free number is XXIII or XXIV, depending on whose names stick. Here is where that ice is most likely to turn up; in the table and in 3D these places carry the ✦ sign.</p>
+<ul class="nxl" id="nxl"></ul>
+</div></section>
+
+<section class="band" id="pharma"><div class="wrap">
+<h2>Ices in pharmaceutics</h2>
+<p class="lede">Terrestrial ices at work in making and researching medicines: in drying and storing drugs, in freezing cells and in solving the structures of target proteins. They are marked pink throughout the site.</p>
+<ul class="phl" id="phl"></ul>
+</div></section>
+</main>
+
+<footer class="band deep"><div class="wrap">
+<p>Lattices come from the Crystallography Open Database (COD): atomic coordinates, symmetry and site occupancies from X-ray and neutron diffraction. Ices X, XVIII, XX and the C₂ hydrate are built from published cell parameters. For ices XXII, XXIII and plastic VII there are no coordinates in an open database yet: the closest known lattices are shown instead, with a note. The table cells are a coarse summary of reviews and papers; “no experiments” means we know of no such work.</p>
+<p><a href="index.html">← All ice scales</a> · <a href="guests.html">Ice guests</a> · <a href="nucleation.html">What starts ice</a></p>
+</div></footer>
+
+<script src="../assets/scales.js?v=17"></script>
+<script src="../assets/data-phases.js?v=17"></script>
+<script src="../assets/lattice.js?v=17"></script>
+<script src="../assets/i18n/en.js?v=17"></script>
+<script>ICE.render()</script>
+<script src="../assets/phases.js?v=17"></script>
+<script src="../assets/status.js?v=17"></script>
+</body>
+</html>

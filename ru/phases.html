@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Карта льдов</title>
+<meta name="description" content="Карта всех открытых льдов и гидратов: таблица давление × температура для шести слоёв состава и тот же блок в 3D, с отметками, где эксперименты есть, где их мало и где не было ни одного. Каждый лёд открывается трёхмерной решёткой по данным дифракции; льды с применением в фармацевтике выделены розовым.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;600&family=Unbounded:wght@600&display=swap" rel="stylesheet">
+<link rel="alternate" hreflang="ru" href="phases.html">
+<link rel="alternate" hreflang="en" href="../en/phases.html">
+<link rel="alternate" hreflang="fr" href="../fr/phases.html">
+<link rel="stylesheet" href="../assets/ice.css?v=17">
+</head>
+<body>
+
+<header class="band deep"><div class="wrap">
+<div class="topbar"><nav class="langs" aria-label="Язык"><a href="../en/phases.html" hreflang="en" lang="en">EN</a><a href="../fr/phases.html" hreflang="fr" lang="fr">FR</a><a href="phases.html" aria-current="page" lang="ru">RU</a></nav><span class="status" id="status" role="status" aria-live="polite"><span class="pulse"></span><span id="statusText">Service available</span></span></div>
+<p class="crumb"><a href="./">← Все шкалы льда</a></p>
+<div class="hero">
+<div>
+<h1>Карта льдов</h1>
+<p class="lede">Льды с I по XXII (за номер XXII спорят две группы), пластичный лёд VII, четыре аморфных льда, клатраты и заполненные льды — где по давлению, температуре и составу их нашли и куда эксперимент ещё не добрался. Нажми на любой лёд, и откроется его решётка в 3D, построенная по данным дифракции.</p>
+<p class="key">■ много опытов &nbsp; □ отдельные опыты &nbsp; ▨ ни одного опыта &nbsp; <span class="pk">●</span> применение в фармацевтике &nbsp; <span class="nxk">✦</span> здесь может быть следующий лёд</p>
+<div class="pages"><a href="#disc">Открытия по годам</a><a href="#diag">До 3 ГПа</a><a href="#table">Таблица 2D</a><a href="#cube">Блок 3D</a><a href="#gaps">Белые пятна</a><a href="#next">Следующий лёд</a><a href="#pharma">Фармацевтика</a></div>
+</div>
+<figure><svg id="hero3d" tabindex="0" role="img" aria-label="Решётка обычного льда Ih, вращается; нажми, чтобы открыть"></svg>
+<figcaption>Лёд Ih: 72 молекулы, нейтронная дифракция на D₂O (Leadbetter et al., 1985). Нажми, чтобы открыть.</figcaption></figure>
+</div>
+</div></header>
+
+<main>
+<section data-scale="disc" id="disc"></section>
+
+<section class="band" id="diag"><div class="wrap">
+<h2>Знакомый угол карты: до 3 ГПа</h2>
+<p class="lede">Классическая фазовая диаграмма воды, какую рисуют в учебниках. Это левый нижний угол большой таблицы ниже: давление до 3 ГПа, температура до 420 K. Зелёным отмечены льды с хаотичными водородами, штриховкой — льды с упорядоченными водородами.</p>
+<figure class="diag"><div class="paper"><svg width="100%" focusable="false" viewBox="0 0 680 490" role="img" xmlns="http://www.w3.org/2000/svg">
+<title>Фазовая диаграмма льда до 3 ГПа</title>
+<desc>Схематичная карта устойчивых фаз воды при давлении 0–3 ГПа и температуре 0–420 K. Фазы с хаотичными водородами (Ih, III, V, VI, VII) и упорядоченными (XI, II, XV, VIII) выделены разным цветом; пунктир — комнатная температура.</desc>
+<defs>
+<pattern id="dg-hatch" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="7" stroke="#7F77DD" stroke-width="1" stroke-opacity="0.4"/></pattern>
+<mask id="dg-gaps" maskUnits="userSpaceOnUse" x="-68" y="-49" width="816" height="588"><rect x="-68" y="-49" width="816" height="588" fill="white"/><rect x="208.2375030517578" y="85.4000015258789" width="83.5250015258789" height="19.199999809265137" fill="black" rx="2"/><rect x="79.8812484741211" y="244.60000610351562" width="20.237500190734863" height="20.80000114440918" fill="black" rx="2"/><rect x="79.1875" y="359.6000061035156" width="21.625" height="20.80000114440918" fill="black" rx="2"/><rect x="110.2750015258789" y="113.5999984741211" width="19.449999809265137" height="20.80000114440918" fill="black" rx="2"/><rect x="160.03125" y="177.60000610351562" width="17.9375" height="20.80000114440918" fill="black" rx="2"/><rect x="155.18125915527344" y="309.6000061035156" width="15.637500286102295" height="20.80000114440918" fill="black" rx="2"/><rect x="319.125" y="199.60000610351562" width="21.75" height="20.80000114440918" fill="black" rx="2"/><rect x="276.1312561035156" y="334.6000061035156" width="27.73750114440918" height="20.80000114440918" fill="black" rx="2"/><rect x="500.3125" y="289.6000061035156" width="29.375" height="20.80000114440918" fill="black" rx="2"/><rect x="567.21875" y="107.5999984741211" width="25.5625" height="20.80000114440918" fill="black" rx="2"/><rect x="62.212501525878906" y="407.3999938964844" width="15.575000286102295" height="19.199999809265137" fill="black" rx="2"/><rect x="152.16250610351562" y="407.3999938964844" width="25.67500114440918" height="19.199999809265137" fill="black" rx="2"/><rect x="253.55624389648438" y="407.3999938964844" width="12.887500286102295" height="19.199999809265137" fill="black" rx="2"/><rect x="343.35626220703125" y="407.3999938964844" width="23.287500381469727" height="19.199999809265137" fill="black" rx="2"/><rect x="442.3374938964844" y="407.3999938964844" width="15.325000286102295" height="19.199999809265137" fill="black" rx="2"/><rect x="532.1375122070312" y="407.3999938964844" width="25.725000381469727" height="19.199999809265137" fill="black" rx="2"/><rect x="632.2937622070312" y="407.3999938964844" width="15.412499904632568" height="19.199999809265137" fill="black" rx="2"/><rect x="229.3937530517578" y="427.3999938964844" width="251.21250915527344" height="19.199999809265137" fill="black" rx="2"/><rect x="48.42499923706055" y="390.3999938964844" width="15.575000286102295" height="19.199999809265137" fill="black" rx="2"/><rect x="35.97500228881836" y="304.3999938964844" width="28.024999618530273" height="19.199999809265137" fill="black" rx="2"/><rect x="33.53750228881836" y="219.40000915527344" width="30.462499618530273" height="19.199999809265137" fill="black" rx="2"/><rect x="33.4375" y="133.40000915527344" width="30.5625" height="19.199999809265137" fill="black" rx="2"/><rect x="33.10000228881836" y="47.400001525878906" width="30.899999618530273" height="19.199999809265137" fill="black" rx="2"/><rect x="66" y="14.399999618530273" width="99.5" height="19.199999809265137" fill="black" rx="2"/><rect x="86" y="452.3999938964844" width="126.6624984741211" height="19.199999809265137" fill="black" rx="2"/><rect x="256" y="452.3999938964844" width="149.5500030517578" height="19.199999809265137" fill="black" rx="2"/><rect x="459" y="452.3999938964844" width="150.6875" height="19.199999809265137" fill="black" rx="2"/></mask></defs>
+<path d="M70 40 L70 166 L89 174 L110 185 L136.5 180 L190 166 L260 143 L355 121 L491 96 L553 74 L640 47 L640 40 Z" fill="#378ADD" fill-opacity="0.12" stroke="none"/>
+<text x="250" y="95" text-anchor="middle" dominant-baseline="central" font-size="12" class="dg-m">жидкая вода</text>
+<g>
+<path d="M70 166 L89 174 L110 185 L110.5 196 L110 338 L70 338 Z" fill="#1D9E75" fill-opacity="0.2" stroke-width="0.6" class="dg-s"/>
+<text x="90" y="255" text-anchor="middle" dominant-baseline="central" font-size="14" font-weight="500" class="dg-i">Ih</text>
+</g>
+<g>
+<path d="M70 338 L110 338 L110 400 L70 400 Z" fill="#7F77DD" fill-opacity="0.2" stroke-width="0.6" class="dg-s"/>
+<path d="M70 338 L110 338 L110 400 L70 400 Z" fill="url(#dg-hatch)" stroke="none"/>
+<text x="90" y="370" text-anchor="middle" dominant-baseline="central" font-size="14" font-weight="500" class="dg-i">XI</text>
+</g>
+<g>
+<path d="M110 185 L136.5 180 L135.5 187 L110.5 196 Z" fill="#1D9E75" fill-opacity="0.2" stroke-width="0.6" class="dg-s"/>
+<line x1="122" y1="186" x2="120" y2="134" mask="url(#dg-gaps)" stroke-width="0.5" stroke-dasharray="4 3" class="dg-l"/>
+<text x="120" y="124" text-anchor="middle" dominant-baseline="central" font-size="14" font-weight="500" class="dg-i">III</text>
+</g>
+<g>
+<path d="M136.5 180 L190 166 L188 213 L135.5 187 Z" fill="#1D9E75" fill-opacity="0.2" stroke-width="0.6" class="dg-s"/>
+<text x="169" y="188" text-anchor="middle" dominant-baseline="central" font-size="14" font-weight="500" class="dg-i">V</text>
+</g>
+<g>
+<path d="M110.5 196 L135.5 187 L188 213 L212.5 288.6 L222 400 L110 400 L110 338 Z" fill="#7F77DD" fill-opacity="0.2" stroke-width="0.6" class="dg-s"/>
+<path d="M110.5 196 L135.5 187 L188 213 L212.5 288.6 L222 400 L110 400 L110 338 Z" fill="url(#dg-hatch)" stroke="none"/>
+<text x="163" y="320" text-anchor="middle" dominant-baseline="central" font-size="14" font-weight="500" class="dg-i">II</text>
+</g>
+<g>
+<path d="M190 166 L260 143 L355 121 L491 96 L469 162 L374 288.6 L212.5 288.6 L188 213 Z" fill="#1D9E75" fill-opacity="0.2" stroke-width="0.6" class="dg-s"/>
+<text x="330" y="210" text-anchor="middle" dominant-baseline="central" font-size="14" font-weight="500" class="dg-i">VI</text>
+</g>
+<g>
+<path d="M212.5 288.6 L374 288.6 L355 400 L222 400 Z" fill="#7F77DD" fill-opacity="0.2" stroke-width="0.6" class="dg-s"/>
+<path d="M212.5 288.6 L374 288.6 L355 400 L222 400 Z" fill="url(#dg-hatch)" stroke="none"/>
+<text x="290" y="345" text-anchor="middle" dominant-baseline="central" font-size="14" font-weight="500" class="dg-i">XV</text>
+</g>
+<g>
+<path d="M374 288.6 L469 162 L640 166 L640 400 L355 400 Z" fill="#7F77DD" fill-opacity="0.2" stroke-width="0.6" class="dg-s"/>
+<path d="M374 288.6 L469 162 L640 166 L640 400 L355 400 Z" fill="url(#dg-hatch)" stroke="none"/>
+<text x="515" y="300" text-anchor="middle" dominant-baseline="central" font-size="14" font-weight="500" class="dg-i">VIII</text>
+</g>
+<g>
+<path d="M469 162 L491 96 L553 74 L640 47 L640 166 Z" fill="#1D9E75" fill-opacity="0.2" stroke-width="0.6" class="dg-s"/>
+<text x="580" y="118" text-anchor="middle" dominant-baseline="central" font-size="14" font-weight="500" class="dg-i">VII</text>
+</g>
+<line x1="70" y1="149" x2="640" y2="149" stroke-width="1" stroke-dasharray="4 4" class="dg-s"/>
+<line x1="70" y1="400" x2="640" y2="400" stroke-width="0.8" class="dg-s"/>
+<line x1="70" y1="40" x2="70" y2="400" stroke-width="0.8" class="dg-s"/>
+<g stroke-width="0.8" class="dg-s">
+<line x1="70" y1="400" x2="70" y2="405" stroke-width="0.8" class="dg-s"/><line x1="165" y1="400" x2="165" y2="405" stroke-width="0.8" class="dg-s"/><line x1="260" y1="400" x2="260" y2="405" stroke-width="0.8" class="dg-s"/><line x1="355" y1="400" x2="355" y2="405" stroke-width="0.8" class="dg-s"/><line x1="450" y1="400" x2="450" y2="405" stroke-width="0.8" class="dg-s"/><line x1="545" y1="400" x2="545" y2="405" stroke-width="0.8" class="dg-s"/><line x1="640" y1="400" x2="640" y2="405" stroke-width="0.8" class="dg-s"/>
+<line x1="65" y1="400" x2="70" y2="400" stroke-width="0.8" class="dg-s"/><line x1="65" y1="314" x2="70" y2="314" stroke-width="0.8" class="dg-s"/><line x1="65" y1="229" x2="70" y2="229" stroke-width="0.8" class="dg-s"/><line x1="65" y1="143" x2="70" y2="143" stroke-width="0.8" class="dg-s"/><line x1="65" y1="57" x2="70" y2="57" stroke-width="0.8" class="dg-s"/>
+</g>
+<text x="70" y="417" text-anchor="middle" dominant-baseline="central" font-size="12" class="dg-m">0</text>
+<text x="165" y="417" text-anchor="middle" dominant-baseline="central" font-size="12" class="dg-m">0,5</text>
+<text x="260" y="417" text-anchor="middle" dominant-baseline="central" font-size="12" class="dg-m">1</text>
+<text x="355" y="417" text-anchor="middle" dominant-baseline="central" font-size="12" class="dg-m">1,5</text>
+<text x="450" y="417" text-anchor="middle" dominant-baseline="central" font-size="12" class="dg-m">2</text>
+<text x="545" y="417" text-anchor="middle" dominant-baseline="central" font-size="12" class="dg-m">2,5</text>
+<text x="640" y="417" text-anchor="middle" dominant-baseline="central" font-size="12" class="dg-m">3</text>
+<text x="355" y="437" text-anchor="middle" dominant-baseline="central" font-size="12" class="dg-m">давление, ГПа (1 ГПа ≈ 10 000 атмосфер)</text>
+<text x="60" y="400" text-anchor="end" dominant-baseline="central" font-size="12" class="dg-m">0</text>
+<text x="60" y="314" text-anchor="end" dominant-baseline="central" font-size="12" class="dg-m">100</text>
+<text x="60" y="229" text-anchor="end" dominant-baseline="central" font-size="12" class="dg-m">200</text>
+<text x="60" y="143" text-anchor="end" dominant-baseline="central" font-size="12" class="dg-m">300</text>
+<text x="60" y="57" text-anchor="end" dominant-baseline="central" font-size="12" class="dg-m">400</text>
+<text x="70" y="24" text-anchor="start" dominant-baseline="central" font-size="12" class="dg-m">температура, K</text>
+<rect x="70" y="455" width="14" height="14" rx="3" fill="#1D9E75" fill-opacity="0.25" stroke-width="0.5" class="dg-s"/>
+<text x="90" y="462" dominant-baseline="central" font-size="12" class="dg-m">водороды хаотичны</text>
+<rect x="240" y="455" width="14" height="14" rx="3" fill="#7F77DD" fill-opacity="0.25" stroke-width="0.5" class="dg-s"/>
+<rect x="240" y="455" width="14" height="14" rx="3" fill="url(#dg-hatch)" stroke="none"/>
+<text x="260" y="462" dominant-baseline="central" font-size="12" class="dg-m">водороды упорядочены</text>
+<line x1="425" y1="462" x2="455" y2="462" stroke-width="1" stroke-dasharray="4 4" class="dg-s"/>
+<text x="463" y="462" dominant-baseline="central" font-size="12" class="dg-m">комнатная температура</text>
+</svg></div>
+<figcaption>Границы фаз на схеме приблизительные. <a href="../assets/img/ice-phases-3gpa.ru.svg?v=17">Открыть картинку целиком</a></figcaption></figure>
+</div></section>
+
+<section class="band" id="table"><div class="wrap">
+<h2>Давление × температура: где искали</h2>
+<p class="lede">Каждая клетка — диапазон давления и температуры. Цвет говорит, сколько там экспериментов, значки — какие льды найдены. Вкладки переключают слой состава: чистая вода, следы примесей, растворы, клатраты и богатые гостями гидраты. Границы клеток грубые: внутри одной клетки бывает граница фаз.</p>
+<div class="tabs" id="ptabs" role="group" aria-label="Слой состава"></div>
+<div class="legend"><span><i class="sw c2"></i>много экспериментов</span><span><i class="sw c1"></i>отдельные эксперименты</span><span><i class="sw c0"></i>ни одного эксперимента</span>
+<span><span class="chip k-st">VII</span>устойчивый</span><span><span class="chip k-ord">XI</span>упорядоченный</span><span><span class="chip k-mt">IV</span>метастабильный</span><span><span class="chip k-si">XVIII</span>суперионный</span><span><span class="chip k-hyd">sI</span>гидрат</span><span><span class="chip k-th">Pbca</span>только расчёт</span><span><span class="chip k-st ph">Ih</span>фармацевтика</span><span><span class="chip nx">✦</span>здесь может быть следующий лёд</span><span>пунктир — мало опытов</span></div>
+<p class="stats" id="ptstat"></p>
+<div class="ptw" id="ptw"></div>
+</div></section>
+
+<section class="band" id="cube"><div class="wrap">
+<h2>Тот же блок в 3D: давление × температура × состав</h2>
+<p class="lede">Третья ось — доля того, что добавлено к воде: от чистой воды до гидратов, где гостей столько же, сколько молекул воды. Сплошные кубики — изучено, пунктирные — только расчёт, пустое место — никто не смотрел. Текущий слой яркий, остальные прозрачные. Тяни, чтобы повернуть; нажми на кубик, чтобы увидеть клетку.</p>
+<div class="tabs"><button type="button" class="tgl" id="tgHoles">Показать пустоты</button><button type="button" class="tgl" id="tgPh">Выделить фарму</button><button type="button" class="tgl" id="tgNx">Где ждать новый лёд</button></div>
+<div class="cube"><svg id="cube3d" role="img" aria-label="Трёхмерная таблица: давление, температура и состав"></svg></div>
+<div class="card" id="cubecard" aria-live="polite"></div>
+<p class="stats" id="allstat"></p>
+</div></section>
+
+<section class="band" id="gaps"><div class="wrap">
+<h2>Куда эксперимент ещё не добрался</h2>
+<ul class="gaps">
+<li><b>Лёд под растяжением</b>Растягивать удавалось только жидкую воду, до −140 МПа в микровключениях. Для льда при отрицательном давлении есть лишь расчёты: пустые клатраты XVI и sH, «лёд 0», сверхлёгкие аэрольды.</li>
+<li><b>Холодно и выше 0,43 ТПа</b>Статические наковальни дошли до ≈0,43 ТПа: так в 2026 году нашли лёд XXII. Ударные волны при таком сжатии греют на тысячи градусов. Следующие льды, Pbca и P2₁/c, существуют только в расчётах.</li>
+<li><b>Всё выше 1 ТПа</b>Ни одного опыта. Расчёты обещают льды из цепочек и слоёв, суперионные фазы, а выше 5 ТПа — распад воды на другие соединения водорода и кислорода.</li>
+<li><b>0,2–2 ГПа при 1500–6000 K</b>Для наковален с нагревом это слишком горячо, а ударная волна при таком слабом сжатии почти не греет. Вода здесь почти не изучена.</li>
+<li><b>Примеси под большим давлением</b>Выше 10 ГПа изучены только соль во льду VII, гидраты метана и водорода. Как ведут себя упорядочивающие примеси (KOH, HCl) во льдах VII, VIII и X, почти не известно.</li>
+<li><b>«Ничейная земля» переохлаждённой воды</b>Между −113 и −41 °C при обычном давлении жидкая вода кристаллизуется за микросекунды. Первые прямые измерения там появились лишь в 2017–2020 годах, лазерными импульсами.</li>
+</ul>
+</div></section>
+
+<section class="band" id="next"><div class="wrap">
+<h2><span class="nxk">✦</span> Здесь может быть следующий лёд</h2>
+<p class="lede">Номер XXII уже занят, причём дважды: в 2025 году токийская группа в препринте назвала так метастабильный лёд из 304 молекул, а в 2026-м эдинбургская группа в Nature Materials — лёд выше 308 ГПа. Токийцы к тому же назвали XXIII упорядоченный вариант льда XXI. Так что следующий свободный номер — XXIII или XXIV, смотря чьи имена устоят. Вот где этот лёд вероятнее всего найдётся; в таблице и в 3D эти места отмечены значком ✦.</p>
+<ul class="nxl" id="nxl"></ul>
+</div></section>
+
+<section class="band" id="pharma"><div class="wrap">
+<h2>Льды в фармацевтике</h2>
+<p class="lede">Земные льды, которые работают в производстве и исследовании лекарств: при сушке и хранении препаратов, при заморозке клеток и при определении строения белков-мишеней. Розовым они отмечены на всём сайте.</p>
+<ul class="phl" id="phl"></ul>
+</div></section>
+</main>
+
+<footer class="band deep"><div class="wrap">
+<p>Решётки взяты из Открытой кристаллографической базы (COD): координаты атомов, симметрия и заселённость мест по рентгеновской и нейтронной дифракции. Льды X, XVIII, XX и гидрат C₂ построены по опубликованным параметрам ячейки. Для льдов XXII, XXIII и пластичного VII координат в открытой базе пока нет: вместо них показаны ближайшие известные решётки, с пометкой. Клетки таблиц — грубая сводка по обзорам и статьям; «ни одного эксперимента» значит, что мы таких работ не знаем.</p>
+<p><a href="./">← Все шкалы льда</a> · <a href="guests.html">Гости льда</a> · <a href="nucleation.html">Кто запускает лёд</a></p>
+</div></footer>
+
+<script src="../assets/scales.js?v=17"></script>
+<script src="../assets/data-phases.js?v=17"></script>
+<script src="../assets/lattice.js?v=17"></script>
+<script>ICE.render()</script>
+<script src="../assets/phases.js?v=17"></script>
+<script src="../assets/status.js?v=17"></script>
+</body>
+</html>

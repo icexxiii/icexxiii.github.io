@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ice scales</title>
+<meta name="description" content="An interactive poster of 32 scales for water and ice: pressure, temperature with negative kelvins, speed, gravity, electric and magnetic fields, observation time and cosmic time, rates of cooling, heating, compression and growth, preparation path, solutions, dopants, guest molecules, quantumness, size, pores, milling, shear, vibrations, radiation, light, nucleation, antifreezes, snowflake shape, surface, snow metamorphism, cubicity, ice-sheet depth and altitude. Every scale has labelled points; hovering highlights the note in the list below the scale.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;600&family=Unbounded:wght@600&display=swap" rel="stylesheet">
+<link rel="alternate" hreflang="ru" href="../ru/index.html">
+<link rel="alternate" hreflang="en" href="../en/index.html">
+<link rel="alternate" hreflang="fr" href="../fr/index.html">
+<link rel="stylesheet" href="../assets/ice.css?v=17">
+</head>
+<body>
+
+<header class="band deep"><div class="wrap">
+<div class="topbar"><nav class="langs" aria-label="Language"><a href="index.html" aria-current="page" lang="en">EN</a><a href="../fr/index.html" hreflang="fr" lang="fr">FR</a><a href="../ru/index.html" hreflang="ru" lang="ru">RU</a></nav><span class="status" id="status" role="status" aria-live="polite"><span class="pulse"></span><span id="statusText">Service available</span></span></div>
+<h1>Ice scales</h1>
+<p class="lede">Thirty-two axes along which water and ice can be moved: from tension to the centre of a neutron star, from +0 K through ±∞ to −0 K, from the pace of a glacier to a shock wave, from one molecule to an ice sheet, from a bacterium that starts ice to a protein that stops it. Hover over a point or a line to link them; click to see the lattice.</p>
+<p class="key">● measured or observed &nbsp; ○ calculation, model or hypothesis &nbsp; <span class="pk">●</span> related to pharmaceutics &nbsp;·&nbsp; click a point to open the ice lattice in 3D</p>
+<div class="pages"><a href="phases.html">Ice map: where people have looked and where not</a><a href="guests.html">Ice guests: 76 substances</a><a href="nucleation.html">What starts ice</a></div>
+<nav class="groups" data-nav aria-label="Scales"></nav>
+</div></header>
+
+<main data-groups></main>
+
+<footer class="band deep"><div class="wrap">
+<p>Numbers are orders of magnitude and estimates from research papers and reviews; years are given in the labels. Hollow points mark calculations, models and hypotheses: their positions may shift with new data.</p>
+<p><a href="phases.html">Ice map</a> · <a href="guests.html">Ice guests</a> · <a href="nucleation.html">What starts ice</a></p>
+</div></footer>
+
+<script src="../assets/scales.js?v=17"></script>
+<script src="../assets/data-phases.js?v=17"></script>
+<script src="../assets/lattice.js?v=17"></script>
+<script src="../assets/data-main.js?v=17"></script>
+<script src="../assets/data-more.js?v=17"></script>
+<script src="../assets/i18n/en.js?v=17"></script>
+<script>ICE.render()</script>
+<script src="../assets/status.js?v=17"></script>
+</body>
+</html>

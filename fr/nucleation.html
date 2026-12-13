@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ce qui déclenche la glace</title>
+<meta name="description" content="Une page sur la nucléation de la glace : pourquoi l’eau pure se met en surfusion jusqu’à −38 °C et en dessous, quelles particules déclenchent la congélation (bactéries, champignons, iodure d’argent, feldspath, poussière, suie), combien il y en a dans l’air, et quelles protéines empêchent au contraire la glace de croître. Échelles de température, de concentration et d’hystérésis thermique, avec des notes.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;600&family=Unbounded:wght@600&display=swap" rel="stylesheet">
+<link rel="alternate" hreflang="ru" href="../ru/nucleation.html">
+<link rel="alternate" hreflang="en" href="../en/nucleation.html">
+<link rel="alternate" hreflang="fr" href="../fr/nucleation.html">
+<link rel="stylesheet" href="../assets/ice.css?v=17">
+</head>
+<body>
+
+<header class="band deep"><div class="wrap">
+<div class="topbar"><nav class="langs" aria-label="Langue"><a href="../en/nucleation.html" hreflang="en" lang="en">EN</a><a href="nucleation.html" aria-current="page" lang="fr">FR</a><a href="../ru/nucleation.html" hreflang="ru" lang="ru">RU</a></nav><span class="status" id="status" role="status" aria-live="polite"><span class="pulse"></span><span id="statusText">Service available</span></span></div>
+<p class="crumb"><a href="index.html">← Toutes les échelles de la glace</a></p>
+<h1>Ce qui déclenche la glace</h1>
+<p class="lede">Zéro degré est la température à laquelle la glace fond, mais pas forcément celle à laquelle l’eau gèle. Pour geler, l’eau a besoin d’un germe, et celui qui le fournit (une bactérie, un minéral ou le hasard) décide si elle gèlera à −2 °C ou à −40 °C. Survole un point ou une ligne pour les relier ; clique pour voir le réseau.</p>
+<div class="pages"><a href="#how">Comment ça marche</a><a href="#nucall">Tous les déclencheurs</a><a href="#inp">Combien dans l’air</a><a href="#afp">Les freins</a><a href="#sound">Le son</a></div>
+</div></header>
+
+<main>
+<section class="band" id="how"><div class="wrap prose">
+<h2>Comment ça marche</h2>
+<p>Dans l’eau surfondue se forment sans cesse de minuscules agrégats de glace, mais un petit agrégat n’est pas avantageux : il a trop de surface et se redissout. Seul un germe plus grand que la taille critique peut croître : à −10 °C ce sont des dizaines de milliers de molécules, vers −38 °C quelques centaines. Tant qu’un tel germe ne se forme pas par hasard, l’eau reste liquide. C’est la nucléation homogène, et dans des microgouttes pures elle survient vers −38 °C.</p>
+<p>Une surface étrangère facilite la tâche : si les molécules d’eau s’y placent presque comme dans une couche de glace, le germe n’a pas à se former à partir de rien. Un bon gabarit ressemble à la glace par l’espacement de ses atomes (iodure d’argent), par la disposition de ses groupes hydroxyle (feldspath, monocouches d’alcools) ou par des protéines alignées en longues rangées (bactéries). Les détails du relief comptent aussi : marches, fissures et pores où l’eau est déjà rassemblée.</p>
+<h3>Le problème inverse</h3>
+<p>La glace à l’intérieur des cellules est dangereuse pour le vivant : certains organismes cachent leurs déclencheurs et se mettent en surfusion, d’autres déclenchent la glace tôt et hors des cellules, d’autres encore fabriquent des protéines antigel qui se posent sur les faces du cristal et l’empêchent de croître. Ces freins sont sur la dernière échelle.</p>
+</div></section>
+
+<section data-scale="nucall"></section>
+<section data-scale="inp"></section>
+<section data-scale="afp"></section>
+
+<section class="band" id="sound"><div class="wrap">
+<h2>Le son et la congélation</h2>
+<p class="lede">Le son ne change pas le réseau lui-même : à pression ordinaire, l’eau gèle en glace Ih ordinaire avec ou sans ultrasons. Ce que le son décide, c’est quand la congélation commence, combien de cristaux se forment et de quelle taille, et, dans une onde stationnaire, où se placent les particules dans le mélange gelé. On s’en sert pour congeler les aliments, lyophiliser les médicaments et fabriquer des matériaux poreux.</p>
+<ul class="sndl" id="sndl"></ul>
+</div></section>
+</main>
+
+<footer class="band deep"><div class="wrap">
+<p>Les températures de début de congélation sont des valeurs typiques de mesures en laboratoire et sur le terrain ; pour une même substance elles dépendent fortement de la taille et du nombre des particules. Les points creux sont des estimations et des généralisations.</p>
+<p><a href="index.html">← Toutes les échelles de la glace</a> · <a href="phases.html">Carte des glaces</a> · <a href="guests.html">Invités de la glace</a></p>
+</div></footer>
+
+<script src="../assets/scales.js?v=17"></script>
+<script src="../assets/data-phases.js?v=17"></script>
+<script src="../assets/lattice.js?v=17"></script>
+<script src="../assets/data-more.js?v=17"></script>
+<script src="../assets/data-nuc.js?v=17"></script>
+<script src="../assets/sound.js?v=17"></script>
+<script src="../assets/i18n/fr.js?v=17"></script>
+<script>ICE.render()</script>
+<script src="../assets/status.js?v=17"></script>
+</body>
+</html>

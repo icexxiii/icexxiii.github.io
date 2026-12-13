@@ -1,0 +1,79 @@
+<svg width="100%" viewBox="0 0 680 490" role="img" xmlns="http://www.w3.org/2000/svg">
+<title>Ice phase diagram up to 3 GPa</title>
+<desc>A schematic map of the stable phases of water at 0–3 GPa and 0–420 K. Phases with disordered hydrogens (Ih, III, V, VI, VII) and ordered ones (XI, II, XV, VIII) have different colours; the dashed line is room temperature.</desc>
+<style>:root{color-scheme:light dark}svg{font-family:Onest,ui-sans-serif,system-ui,sans-serif}.dg-i{fill:#0b0b0b}.dg-m{fill:#52514e}.dg-s{stroke:#52514e}.dg-l{stroke:#898781}@media (prefers-color-scheme:dark){.dg-i{fill:#eef4f6}.dg-m{fill:#a9b8be}.dg-s{stroke:#7f9299}.dg-l{stroke:#7f9299}}</style>
+<defs>
+<pattern id="dg-hatch" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="7" stroke="#7F77DD" stroke-width="1" stroke-opacity="0.4"/></pattern>
+<mask id="dg-gaps" maskUnits="userSpaceOnUse" x="-68" y="-49" width="816" height="588"><rect x="-68" y="-49" width="816" height="588" fill="white"/><rect x="208.2375030517578" y="85.4000015258789" width="83.5250015258789" height="19.199999809265137" fill="black" rx="2"/><rect x="79.8812484741211" y="244.60000610351562" width="20.237500190734863" height="20.80000114440918" fill="black" rx="2"/><rect x="79.1875" y="359.6000061035156" width="21.625" height="20.80000114440918" fill="black" rx="2"/><rect x="110.2750015258789" y="113.5999984741211" width="19.449999809265137" height="20.80000114440918" fill="black" rx="2"/><rect x="160.03125" y="177.60000610351562" width="17.9375" height="20.80000114440918" fill="black" rx="2"/><rect x="155.18125915527344" y="309.6000061035156" width="15.637500286102295" height="20.80000114440918" fill="black" rx="2"/><rect x="319.125" y="199.60000610351562" width="21.75" height="20.80000114440918" fill="black" rx="2"/><rect x="276.1312561035156" y="334.6000061035156" width="27.73750114440918" height="20.80000114440918" fill="black" rx="2"/><rect x="500.3125" y="289.6000061035156" width="29.375" height="20.80000114440918" fill="black" rx="2"/><rect x="567.21875" y="107.5999984741211" width="25.5625" height="20.80000114440918" fill="black" rx="2"/><rect x="62.212501525878906" y="407.3999938964844" width="15.575000286102295" height="19.199999809265137" fill="black" rx="2"/><rect x="152.16250610351562" y="407.3999938964844" width="25.67500114440918" height="19.199999809265137" fill="black" rx="2"/><rect x="253.55624389648438" y="407.3999938964844" width="12.887500286102295" height="19.199999809265137" fill="black" rx="2"/><rect x="343.35626220703125" y="407.3999938964844" width="23.287500381469727" height="19.199999809265137" fill="black" rx="2"/><rect x="442.3374938964844" y="407.3999938964844" width="15.325000286102295" height="19.199999809265137" fill="black" rx="2"/><rect x="532.1375122070312" y="407.3999938964844" width="25.725000381469727" height="19.199999809265137" fill="black" rx="2"/><rect x="632.2937622070312" y="407.3999938964844" width="15.412499904632568" height="19.199999809265137" fill="black" rx="2"/><rect x="229.3937530517578" y="427.3999938964844" width="251.21250915527344" height="19.199999809265137" fill="black" rx="2"/><rect x="48.42499923706055" y="390.3999938964844" width="15.575000286102295" height="19.199999809265137" fill="black" rx="2"/><rect x="35.97500228881836" y="304.3999938964844" width="28.024999618530273" height="19.199999809265137" fill="black" rx="2"/><rect x="33.53750228881836" y="219.40000915527344" width="30.462499618530273" height="19.199999809265137" fill="black" rx="2"/><rect x="33.4375" y="133.40000915527344" width="30.5625" height="19.199999809265137" fill="black" rx="2"/><rect x="33.10000228881836" y="47.400001525878906" width="30.899999618530273" height="19.199999809265137" fill="black" rx="2"/><rect x="66" y="14.399999618530273" width="99.5" height="19.199999809265137" fill="black" rx="2"/><rect x="86" y="452.3999938964844" width="126.6624984741211" height="19.199999809265137" fill="black" rx="2"/><rect x="256" y="452.3999938964844" width="149.5500030517578" height="19.199999809265137" fill="black" rx="2"/><rect x="459" y="452.3999938964844" width="150.6875" height="19.199999809265137" fill="black" rx="2"/></mask></defs>
+<path d="M70 40 L70 166 L89 174 L110 185 L136.5 180 L190 166 L260 143 L355 121 L491 96 L553 74 L640 47 L640 40 Z" fill="#378ADD" fill-opacity="0.12" stroke="none"/>
+<text x="250" y="95" text-anchor="middle" dominant-baseline="central" font-size="12" class="dg-m">liquid water</text>
+<g>
+<path d="M70 166 L89 174 L110 185 L110.5 196 L110 338 L70 338 Z" fill="#1D9E75" fill-opacity="0.2" stroke-width="0.6" class="dg-s"/>
+<text x="90" y="255" text-anchor="middle" dominant-baseline="central" font-size="14" font-weight="500" class="dg-i">Ih</text>
+</g>
+<g>
+<path d="M70 338 L110 338 L110 400 L70 400 Z" fill="#7F77DD" fill-opacity="0.2" stroke-width="0.6" class="dg-s"/>
+<path d="M70 338 L110 338 L110 400 L70 400 Z" fill="url(#dg-hatch)" stroke="none"/>
+<text x="90" y="370" text-anchor="middle" dominant-baseline="central" font-size="14" font-weight="500" class="dg-i">XI</text>
+</g>
+<g>
+<path d="M110 185 L136.5 180 L135.5 187 L110.5 196 Z" fill="#1D9E75" fill-opacity="0.2" stroke-width="0.6" class="dg-s"/>
+<line x1="122" y1="186" x2="120" y2="134" mask="url(#dg-gaps)" stroke-width="0.5" stroke-dasharray="4 3" class="dg-l"/>
+<text x="120" y="124" text-anchor="middle" dominant-baseline="central" font-size="14" font-weight="500" class="dg-i">III</text>
+</g>
+<g>
+<path d="M136.5 180 L190 166 L188 213 L135.5 187 Z" fill="#1D9E75" fill-opacity="0.2" stroke-width="0.6" class="dg-s"/>
+<text x="169" y="188" text-anchor="middle" dominant-baseline="central" font-size="14" font-weight="500" class="dg-i">V</text>
+</g>
+<g>
+<path d="M110.5 196 L135.5 187 L188 213 L212.5 288.6 L222 400 L110 400 L110 338 Z" fill="#7F77DD" fill-opacity="0.2" stroke-width="0.6" class="dg-s"/>
+<path d="M110.5 196 L135.5 187 L188 213 L212.5 288.6 L222 400 L110 400 L110 338 Z" fill="url(#dg-hatch)" stroke="none"/>
+<text x="163" y="320" text-anchor="middle" dominant-baseline="central" font-size="14" font-weight="500" class="dg-i">II</text>
+</g>
+<g>
+<path d="M190 166 L260 143 L355 121 L491 96 L469 162 L374 288.6 L212.5 288.6 L188 213 Z" fill="#1D9E75" fill-opacity="0.2" stroke-width="0.6" class="dg-s"/>
+<text x="330" y="210" text-anchor="middle" dominant-baseline="central" font-size="14" font-weight="500" class="dg-i">VI</text>
+</g>
+<g>
+<path d="M212.5 288.6 L374 288.6 L355 400 L222 400 Z" fill="#7F77DD" fill-opacity="0.2" stroke-width="0.6" class="dg-s"/>
+<path d="M212.5 288.6 L374 288.6 L355 400 L222 400 Z" fill="url(#dg-hatch)" stroke="none"/>
+<text x="290" y="345" text-anchor="middle" dominant-baseline="central" font-size="14" font-weight="500" class="dg-i">XV</text>
+</g>
+<g>
+<path d="M374 288.6 L469 162 L640 166 L640 400 L355 400 Z" fill="#7F77DD" fill-opacity="0.2" stroke-width="0.6" class="dg-s"/>
+<path d="M374 288.6 L469 162 L640 166 L640 400 L355 400 Z" fill="url(#dg-hatch)" stroke="none"/>
+<text x="515" y="300" text-anchor="middle" dominant-baseline="central" font-size="14" font-weight="500" class="dg-i">VIII</text>
+</g>
+<g>
+<path d="M469 162 L491 96 L553 74 L640 47 L640 166 Z" fill="#1D9E75" fill-opacity="0.2" stroke-width="0.6" class="dg-s"/>
+<text x="580" y="118" text-anchor="middle" dominant-baseline="central" font-size="14" font-weight="500" class="dg-i">VII</text>
+</g>
+<line x1="70" y1="149" x2="640" y2="149" stroke-width="1" stroke-dasharray="4 4" class="dg-s"/>
+<line x1="70" y1="400" x2="640" y2="400" stroke-width="0.8" class="dg-s"/>
+<line x1="70" y1="40" x2="70" y2="400" stroke-width="0.8" class="dg-s"/>
+<g stroke-width="0.8" class="dg-s">
+<line x1="70" y1="400" x2="70" y2="405" stroke-width="0.8" class="dg-s"/><line x1="165" y1="400" x2="165" y2="405" stroke-width="0.8" class="dg-s"/><line x1="260" y1="400" x2="260" y2="405" stroke-width="0.8" class="dg-s"/><line x1="355" y1="400" x2="355" y2="405" stroke-width="0.8" class="dg-s"/><line x1="450" y1="400" x2="450" y2="405" stroke-width="0.8" class="dg-s"/><line x1="545" y1="400" x2="545" y2="405" stroke-width="0.8" class="dg-s"/><line x1="640" y1="400" x2="640" y2="405" stroke-width="0.8" class="dg-s"/>
+<line x1="65" y1="400" x2="70" y2="400" stroke-width="0.8" class="dg-s"/><line x1="65" y1="314" x2="70" y2="314" stroke-width="0.8" class="dg-s"/><line x1="65" y1="229" x2="70" y2="229" stroke-width="0.8" class="dg-s"/><line x1="65" y1="143" x2="70" y2="143" stroke-width="0.8" class="dg-s"/><line x1="65" y1="57" x2="70" y2="57" stroke-width="0.8" class="dg-s"/>
+</g>
+<text x="70" y="417" text-anchor="middle" dominant-baseline="central" font-size="12" class="dg-m">0</text>
+<text x="165" y="417" text-anchor="middle" dominant-baseline="central" font-size="12" class="dg-m">0.5</text>
+<text x="260" y="417" text-anchor="middle" dominant-baseline="central" font-size="12" class="dg-m">1</text>
+<text x="355" y="417" text-anchor="middle" dominant-baseline="central" font-size="12" class="dg-m">1.5</text>
+<text x="450" y="417" text-anchor="middle" dominant-baseline="central" font-size="12" class="dg-m">2</text>
+<text x="545" y="417" text-anchor="middle" dominant-baseline="central" font-size="12" class="dg-m">2.5</text>
+<text x="640" y="417" text-anchor="middle" dominant-baseline="central" font-size="12" class="dg-m">3</text>
+<text x="355" y="437" text-anchor="middle" dominant-baseline="central" font-size="12" class="dg-m">pressure, GPa (1 GPa ≈ 10,000 atmospheres)</text>
+<text x="60" y="400" text-anchor="end" dominant-baseline="central" font-size="12" class="dg-m">0</text>
+<text x="60" y="314" text-anchor="end" dominant-baseline="central" font-size="12" class="dg-m">100</text>
+<text x="60" y="229" text-anchor="end" dominant-baseline="central" font-size="12" class="dg-m">200</text>
+<text x="60" y="143" text-anchor="end" dominant-baseline="central" font-size="12" class="dg-m">300</text>
+<text x="60" y="57" text-anchor="end" dominant-baseline="central" font-size="12" class="dg-m">400</text>
+<text x="70" y="24" text-anchor="start" dominant-baseline="central" font-size="12" class="dg-m">temperature, K</text>
+<rect x="70" y="455" width="14" height="14" rx="3" fill="#1D9E75" fill-opacity="0.25" stroke-width="0.5" class="dg-s"/>
+<text x="90" y="462" dominant-baseline="central" font-size="12" class="dg-m">hydrogens disordered</text>
+<rect x="240" y="455" width="14" height="14" rx="3" fill="#7F77DD" fill-opacity="0.25" stroke-width="0.5" class="dg-s"/>
+<rect x="240" y="455" width="14" height="14" rx="3" fill="url(#dg-hatch)" stroke="none"/>
+<text x="260" y="462" dominant-baseline="central" font-size="12" class="dg-m">hydrogens ordered</text>
+<line x1="425" y1="462" x2="455" y2="462" stroke-width="1" stroke-dasharray="4 4" class="dg-s"/>
+<text x="463" y="462" dominant-baseline="central" font-size="12" class="dg-m">room temperature</text>
+</svg>

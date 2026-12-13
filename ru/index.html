@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Шкалы льда</title>
+<meta name="description" content="Интерактивный плакат из 32 шкал для воды и льда: давление, температура с отрицательными кельвинами, скорость, гравитация, электрическое и магнитное поле, время наблюдения и космическое время, скорость охлаждения, нагрева, сжатия и роста, путь получения, растворы, примеси, гости-молекулы, квантовость, размер, поры, помол, сдвиг, колебания, радиация, свет, зарождение, антифризы, форма снежинок, поверхность, метаморфизм снега, кубичность, глубина ледника и высота в атмосфере. На каждой шкале точки с подписями; наведение подсвечивает пояснение в списке под шкалой.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;600&family=Unbounded:wght@600&display=swap" rel="stylesheet">
+<link rel="alternate" hreflang="ru" href="index.html">
+<link rel="alternate" hreflang="en" href="../en/index.html">
+<link rel="alternate" hreflang="fr" href="../fr/index.html">
+<link rel="stylesheet" href="../assets/ice.css?v=17">
+</head>
+<body>
+
+<header class="band deep"><div class="wrap">
+<div class="topbar"><nav class="langs" aria-label="Язык"><a href="../en/index.html" hreflang="en" lang="en">EN</a><a href="../fr/index.html" hreflang="fr" lang="fr">FR</a><a href="index.html" aria-current="page" lang="ru">RU</a></nav><span class="status" id="status" role="status" aria-live="polite"><span class="pulse"></span><span id="statusText">Service available</span></span></div>
+<h1>Шкалы льда</h1>
+<p class="lede">Тридцать две оси, по которым можно двигать воду и лёд: от растяжения до центра нейтронной звезды, от +0 K через ±∞ до −0 K, от скорости ледника до ударной волны, от одной молекулы до ледникового щита, от бактерии, запускающей лёд, до белка, который его останавливает. Наведи на точку или строку, чтобы связать их, нажми — чтобы увидеть решётку.</p>
+<p class="key">● измерено или наблюдалось &nbsp; ○ расчёт, модель или гипотеза &nbsp; <span class="pk">●</span> связано с фармацевтикой &nbsp;·&nbsp; нажми на точку — откроется решётка льда в 3D</p>
+<div class="pages"><a href="phases.html">Карта льдов: где искали и где нет</a><a href="guests.html">Гости льда: 76 веществ</a><a href="nucleation.html">Кто запускает лёд</a></div>
+<nav class="groups" data-nav aria-label="Шкалы"></nav>
+</div></header>
+
+<main data-groups></main>
+
+<footer class="band deep"><div class="wrap">
+<p>Числа — порядки величин и оценки из научных статей и обзоров, годы указаны в подписях. Полые точки отмечают расчёты, модели и гипотезы: их положение может сдвинуться с новыми данными.</p>
+<p><a href="phases.html">Карта льдов</a> · <a href="guests.html">Гости льда</a> · <a href="nucleation.html">Кто запускает лёд</a></p>
+</div></footer>
+
+<script src="../assets/scales.js?v=17"></script>
+<script src="../assets/data-phases.js?v=17"></script>
+<script src="../assets/lattice.js?v=17"></script>
+<script src="../assets/data-main.js?v=17"></script>
+<script src="../assets/data-more.js?v=17"></script>
+<script>ICE.render()</script>
+<script src="../assets/status.js?v=17"></script>
+</body>
+</html>
