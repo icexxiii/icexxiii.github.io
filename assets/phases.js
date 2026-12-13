@@ -3,28 +3,28 @@
 (()=>{
 const tr=ICE.tr,num=ICE.num,B=ICE.BINS,PH=ICE.PH,REC=ICE.REC;
 const UI={
- P:{ru:'Давление',en:'Pressure',fr:'Pression'},T:{ru:'Температура',en:'Temperature',fr:'Température'},X:{ru:'Состав',en:'Composition',fr:'Composition'},
- gpa:{ru:'ГПа',en:'GPa',fr:'GPa'},tpa:{ru:'ТПа',en:'TPa',fr:'TPa'},
- c2:{ru:'много экспериментов',en:'many experiments',fr:'nombreuses expériences'},
- c1:{ru:'отдельные эксперименты',en:'a few experiments',fr:'quelques expériences'},
- c0:{ru:'ни одного эксперимента',en:'no experiments at all',fr:'aucune expérience'},
- th:{ru:'только расчёт',en:'calculation only',fr:'calcul seulement'},
- none:{ru:'не изучено',en:'unexplored',fr:'inexploré'},
- ph:{ru:'применение в фармацевтике',en:'used in pharmaceutics',fr:'usage pharmaceutique'},
- dotted:{ru:'пунктир — найдено в немногих опытах',en:'dotted: seen in few experiments',fr:'pointillé : vu dans peu d’expériences'},
- stat:{ru:'В слое «{l}» {n} из {m} клеток — без единого эксперимента; ещё {k} изучены отдельными опытами.',en:'In the “{l}” layer, {n} of {m} cells have no experiment at all; {k} more have only a few.',fr:'Dans la couche « {l} », {n} cellules sur {m} n’ont aucune expérience ; {k} autres n’en ont que quelques-unes.'},
- all:{ru:'Во всём блоке: {n} из {m} клеток не изучены ни одним опытом.',en:'Across the whole block, {n} of {m} cells have never been probed by experiment.',fr:'Dans tout le bloc, {n} cellules sur {m} n’ont jamais été sondées par l’expérience.'},
- holes:{ru:'Показать пустоты',en:'Show gaps',fr:'Montrer les vides'},
- phT:{ru:'Выделить фарму',en:'Highlight pharma',fr:'Montrer la pharma'},
- pick:{ru:'Нажми на кубик, чтобы увидеть, что в клетке.',en:'Click a cube to see what is in that cell.',fr:'Clique sur un cube pour voir le contenu de la cellule.'},
- cell:{ru:'Клетка',en:'Cell',fr:'Cellule'},
- lat:{ru:'Открыть решётку',en:'Open the lattice',fr:'Ouvrir le réseau'},
- nx:{ru:'Здесь может быть следующий лёд',en:'The next ice may be here',fr:'La prochaine glace est peut-être ici'},
- nxStat:{ru:'Клеток со значком ✦, где может появиться следующий лёд: {x}.',en:'Cells marked ✦, where the next ice may appear: {x}.',fr:'Cellules marquées ✦, où la prochaine glace pourrait apparaître : {x}.'},
- refs:{ru:'Работы',en:'Papers',fr:'Travaux'},
- near:{ru:'Похожая известная решётка',en:'Closest known lattice',fr:'Réseau connu le plus proche'},
- onmap:{ru:'Показать на карте',en:'Show on the map',fr:'Voir sur la carte'},
- drag:{ru:'Тяни, чтобы повернуть блок.',en:'Drag to turn the block.',fr:'Glisse pour tourner le bloc.'}
+ P:{ru:'Давление',en:'Pressure',fr:'Pression',ro:'Presiune'},T:{ru:'Температура',en:'Temperature',fr:'Température',ro:'Temperatură'},X:{ru:'Состав',en:'Composition',fr:'Composition',ro:'Compoziție'},
+ gpa:{ru:'ГПа',en:'GPa',fr:'GPa',ro:'GPa'},tpa:{ru:'ТПа',en:'TPa',fr:'TPa',ro:'TPa'},
+ c2:{ru:'много экспериментов',en:'many experiments',fr:'nombreuses expériences',ro:'multe experimente'},
+ c1:{ru:'отдельные эксперименты',en:'a few experiments',fr:'quelques expériences',ro:'puține experimente'},
+ c0:{ru:'ни одного эксперимента',en:'no experiments at all',fr:'aucune expérience',ro:'niciun experiment'},
+ th:{ru:'только расчёт',en:'calculation only',fr:'calcul seulement',ro:'doar calcule'},
+ none:{ru:'не изучено',en:'unexplored',fr:'inexploré',ro:'neexplorat'},
+ ph:{ru:'применение в фармацевтике',en:'used in pharmaceutics',fr:'usage pharmaceutique',ro:'folosit în farmaceutică'},
+ dotted:{ru:'пунктир — найдено в немногих опытах',en:'dotted: seen in few experiments',fr:'pointillé : vu dans peu d’expériences',ro:'punctat: observat în puține experimente'},
+ stat:{ru:'В слое «{l}» {n} из {m} клеток — без единого эксперимента; ещё {k} изучены отдельными опытами.',en:'In the “{l}” layer, {n} of {m} cells have no experiment at all; {k} more have only a few.',fr:'Dans la couche « {l} », {n} cellules sur {m} n’ont aucune expérience ; {k} autres n’en ont que quelques-unes.',ro:'În stratul „{l}”, {n} din {m} celule nu au niciun experiment; alte {k} au doar câteva.'},
+ all:{ru:'Во всём блоке: {n} из {m} клеток не изучены ни одним опытом.',en:'Across the whole block, {n} of {m} cells have never been probed by experiment.',fr:'Dans tout le bloc, {n} cellules sur {m} n’ont jamais été sondées par l’expérience.',ro:'În tot blocul, {n} din {m} celule nu au fost niciodată verificate experimental.'},
+ holes:{ru:'Показать пустоты',en:'Show gaps',fr:'Montrer les vides',ro:'Arată golurile'},
+ phT:{ru:'Выделить фарму',en:'Highlight pharma',fr:'Montrer la pharma',ro:'Evidențiază farma'},
+ pick:{ru:'Нажми на кубик, чтобы увидеть, что в клетке.',en:'Click a cube to see what is in that cell.',fr:'Clique sur un cube pour voir le contenu de la cellule.',ro:'Clic pe un cub pentru a vedea ce se află în acea celulă.'},
+ cell:{ru:'Клетка',en:'Cell',fr:'Cellule',ro:'Celulă'},
+ lat:{ru:'Открыть решётку',en:'Open the lattice',fr:'Ouvrir le réseau',ro:'Deschide rețeaua'},
+ nx:{ru:'Здесь может быть следующий лёд',en:'The next ice may be here',fr:'La prochaine glace est peut-être ici',ro:'Următoarea gheață poate fi aici'},
+ nxStat:{ru:'Клеток со значком ✦, где может появиться следующий лёд: {x}.',en:'Cells marked ✦, where the next ice may appear: {x}.',fr:'Cellules marquées ✦, où la prochaine glace pourrait apparaître : {x}.',ro:'Celule marcate cu ✦, unde poate apărea următoarea gheață: {x}.'},
+ refs:{ru:'Работы',en:'Papers',fr:'Travaux',ro:'Lucrări'},
+ near:{ru:'Похожая известная решётка',en:'Closest known lattice',fr:'Réseau connu le plus proche',ro:'Cea mai apropiată rețea cunoscută'},
+ onmap:{ru:'Показать на карте',en:'Show on the map',fr:'Voir sur la carte',ro:'Arată pe hartă'},
+ drag:{ru:'Тяни, чтобы повернуть блок.',en:'Drag to turn the block.',fr:'Glisse pour tourner le bloc.',ro:'Trage pentru a roti blocul.'}
 };
 const U=k=>tr(UI[k]),esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const fill=(t,o)=>t.replace(/\{(\w)\}/g,(_,k)=>o[k]);
@@ -191,7 +191,7 @@ const cube=(()=>{
 function pharma(){
   const ul=document.getElementById('phl');if(!ul)return;
   const ks=Object.keys(PH).filter(k=>PH[k].ph).sort((a,b)=>({use:0,aware:1,res:2})[PH[a].ph.lv]-({use:0,aware:1,res:2})[PH[b].ph.lv]);
-  const lv={use:{ru:'применяется',en:'in use',fr:'utilisé'},aware:{ru:'учитывают',en:'taken into account',fr:'pris en compte'},res:{ru:'исследуется или предложено',en:'studied or proposed',fr:'étudié ou proposé'}};
+  const lv={use:{ru:'применяется',en:'in use',fr:'utilisé',ro:'în uz'},aware:{ru:'учитывают',en:'taken into account',fr:'pris en compte',ro:'luată în calcul'},res:{ru:'исследуется или предложено',en:'studied or proposed',fr:'étudié ou proposé',ro:'studiat sau propus'}};
   ul.innerHTML=ks.map(k=>{const p=PH[k];return `<li><h3>${chip({k,e:2},tr(p.n))} ${esc(tr(p.n).replace(/^./,x=>x.toUpperCase()))} <span class="lv">${esc(tr(lv[p.ph.lv]))}</span></h3><p>${esc(tr(p.ph.t))}</p><button type="button" data-open="${k}">${esc(U('lat'))}</button></li>`}).join('');
   ul.querySelectorAll('[data-open]').forEach(b=>b.onclick=()=>ICE.openLat(b.dataset.open,null));
 }

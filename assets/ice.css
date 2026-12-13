@@ -51,6 +51,7 @@ nav.groups{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,2
 .notes .th b::after{content:" · теория";font-weight:400;color:var(--mut)}
 :lang(en) .notes .th b::after{content:" · theory"}
 :lang(fr) .notes .th b::after{content:" · théorie"}
+:lang(ro) .notes .th b::after{content:" · teorie"}
 .notes li.on,.notes li:focus-visible{color:var(--acc)}
 .notes li.on .v{color:var(--acc)}
 section+section{border-top:1px solid var(--line)}

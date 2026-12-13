@@ -3,46 +3,46 @@
 (()=>{
 const tr=ICE.tr,U=o=>tr(UI[o]);
 const UI={
- close:{ru:'Закрыть',en:'Close',fr:'Fermer'},
- mol:{ru:'Молекулы',en:'Molecules',fr:'Molécules'},
- avg:{ru:'Средняя структура',en:'Average structure',fr:'Structure moyenne'},
- hb:{ru:'Связи',en:'Bonds',fr:'Liaisons'},
- cell:{ru:'Ячейка',en:'Unit cell',fr:'Maille'},
- spin:{ru:'Вращение',en:'Spin',fr:'Rotation'},
- reset:{ru:'Сброс',en:'Reset',fr:'Réinitialiser'},
- along:{ru:'Взгляд вдоль оси',en:'Look along axis',fr:'Vue le long de l’axe'},
- other:{ru:'Другая решётка',en:'Another lattice',fr:'Autre réseau'},
- found:{ru:'Открыт',en:'Discovered',fr:'Découverte'},
- where:{ru:'Где',en:'Where',fr:'Où'},
- kind:{ru:'Что это',en:'What it is',fr:'Nature'},
- sg:{ru:'Пространственная группа',en:'Space group',fr:'Groupe d’espace'},
- cellp:{ru:'Ячейка, Å',en:'Unit cell, Å',fr:'Maille, Å'},
- z:{ru:'Молекул воды в ячейке',en:'Water molecules per cell',fr:'Molécules d’eau par maille'},
- rho:{ru:'Плотность',en:'Density',fr:'Densité'},
- prot:{ru:'Протоны',en:'Protons',fr:'Protons'},
- p_ord:{ru:'упорядочены',en:'ordered',fr:'ordonnés'},
- p_dis:{ru:'разупорядочены: каждое из двух мест на связи занято наполовину',en:'disordered: each of the two sites on a bond is half occupied',fr:'désordonnés : chacun des deux sites d’une liaison est occupé à moitié'},
- p_part:{ru:'частично упорядочены',en:'partly ordered',fr:'partiellement ordonnés'},
- p_none:{ru:'положения не измерены, показаны только кислороды',en:'not measured; only the oxygens are shown',fr:'non mesurés ; seuls les oxygènes sont montrés'},
- p_mob:{ru:'текут сквозь решётку; точки — места, где они бывают',en:'flow through the lattice; dots mark where they pass',fr:'circulent dans le réseau ; les points marquent leurs passages'},
- p_mid:{ru:'стоят посередине между кислородами',en:'sit midway between oxygens',fr:'à mi-chemin entre les oxygènes'},
- src:{ru:'Источник',en:'Source',fr:'Source'},
- built:{ru:'Построено по опубликованным параметрам ячейки; файла структуры нет.',en:'Built from published cell parameters; there is no structure file.',fr:'Construit d’après les paramètres de maille publiés ; pas de fichier de structure.'},
- d2o:{ru:'измерено на тяжёлой воде D₂O; плотность пересчитана на H₂O',en:'measured on heavy water D₂O; density converted to H₂O',fr:'mesuré sur l’eau lourde D₂O ; densité convertie pour H₂O'},
- at:{ru:'при',en:'at',fr:'à'},
- hint:{ru:'Тяни, чтобы повернуть; колесо или два пальца — приблизить; стрелки тоже работают.',en:'Drag to turn; wheel or two fingers to zoom; arrow keys work too.',fr:'Glisse pour tourner ; molette ou deux doigts pour zoomer ; les flèches marchent aussi.'},
- snap:{ru:'Показан один из допустимых вариантов: у каждой молекулы два своих протона, на каждой связи ровно один. Пунктир — водородная связь.',en:'One allowed arrangement is shown: each molecule keeps two protons and each bond carries exactly one. Dashes are hydrogen bonds.',fr:'Un arrangement permis est montré : chaque molécule garde deux protons et chaque liaison en porte exactement un. Les tirets sont les liaisons hydrogène.'},
- avgn:{ru:'Непрозрачность протона — доля времени, которую он проводит на этом месте, по данным дифракции.',en:'Proton opacity is the share of time it spends on that site, from diffraction.',fr:'L’opacité d’un proton est la part du temps passée sur ce site, d’après la diffraction.'},
- am:{ru:'Решётки нет. Это схема ближнего порядка: молекулы льда Ih сдвинуты случайно, у HDA и VHDA добавлены лишние соседи.',en:'There is no lattice. This is a sketch of short-range order: ice Ih molecules shifted at random, with extra neighbours added for HDA and VHDA.',fr:'Il n’y a pas de réseau. Voici un schéma de l’ordre local : molécules de glace Ih déplacées au hasard, avec des voisines en plus pour HDA et VHDA.'},
- pt:{ru:'Точка на шкале',en:'Point on the scale',fr:'Point de l’échelle'},
- fb:{ru:'Показан обычный лёд Ih: либо точка о нём, либо в этих условиях льда нет, и это ближайшая знакомая решётка.',en:'Ordinary ice Ih is shown: either the point is about it, or there is no ice under these conditions and this is the closest familiar lattice.',fr:'La glace Ih ordinaire est montrée : soit le point la concerne, soit il n’y a pas de glace dans ces conditions et c’est le réseau familier le plus proche.'},
- ph:{ru:'Фармацевтика',en:'Pharmaceutics',fr:'Pharmacie'},
- use:{ru:'применяется',en:'in use',fr:'utilisée'},aware:{ru:'учитывают',en:'taken into account',fr:'prise en compte'},res:{ru:'исследуется',en:'being studied',fr:'à l’étude'},
- cod:{ru:'Открытая кристаллографическая база',en:'Crystallography Open Database',fr:'Crystallography Open Database'},
- O:{ru:'кислород',en:'oxygen',fr:'oxygène'},H:{ru:'водород',en:'hydrogen',fr:'hydrogène'},C:{ru:'углерод гостя',en:'guest carbon',fr:'carbone de l’invité'},
- N:{ru:'азот',en:'nitrogen',fr:'azote'},Br:{ru:'бром',en:'bromine',fr:'brome'},H2:{ru:'H₂ в пустотах',en:'H₂ in voids',fr:'H₂ dans les vides'},Hm:{ru:'места протонов',en:'proton sites',fr:'sites des protons'},
- load:{ru:'Загружаю решётки…',en:'Loading lattices…',fr:'Chargement des réseaux…'},
- none:{ru:'Для этой точки решётки нет.',en:'There is no lattice for this point.',fr:'Pas de réseau pour ce point.'}
+ close:{ru:'Закрыть',en:'Close',fr:'Fermer',ro:'Închide'},
+ mol:{ru:'Молекулы',en:'Molecules',fr:'Molécules',ro:'Molecule'},
+ avg:{ru:'Средняя структура',en:'Average structure',fr:'Structure moyenne',ro:'Structura medie'},
+ hb:{ru:'Связи',en:'Bonds',fr:'Liaisons',ro:'Legături'},
+ cell:{ru:'Ячейка',en:'Unit cell',fr:'Maille',ro:'Celula elementară'},
+ spin:{ru:'Вращение',en:'Spin',fr:'Rotation',ro:'Rotire'},
+ reset:{ru:'Сброс',en:'Reset',fr:'Réinitialiser',ro:'Resetare'},
+ along:{ru:'Взгляд вдоль оси',en:'Look along axis',fr:'Vue le long de l’axe',ro:'Privire de-a lungul axei'},
+ other:{ru:'Другая решётка',en:'Another lattice',fr:'Autre réseau',ro:'Altă rețea'},
+ found:{ru:'Открыт',en:'Discovered',fr:'Découverte',ro:'Descoperită'},
+ where:{ru:'Где',en:'Where',fr:'Où',ro:'Unde'},
+ kind:{ru:'Что это',en:'What it is',fr:'Nature',ro:'Ce este'},
+ sg:{ru:'Пространственная группа',en:'Space group',fr:'Groupe d’espace',ro:'Grup spațial'},
+ cellp:{ru:'Ячейка, Å',en:'Unit cell, Å',fr:'Maille, Å',ro:'Celula elementară, Å'},
+ z:{ru:'Молекул воды в ячейке',en:'Water molecules per cell',fr:'Molécules d’eau par maille',ro:'Molecule de apă pe celulă'},
+ rho:{ru:'Плотность',en:'Density',fr:'Densité',ro:'Densitate'},
+ prot:{ru:'Протоны',en:'Protons',fr:'Protons',ro:'Protoni'},
+ p_ord:{ru:'упорядочены',en:'ordered',fr:'ordonnés',ro:'ordonați'},
+ p_dis:{ru:'разупорядочены: каждое из двух мест на связи занято наполовину',en:'disordered: each of the two sites on a bond is half occupied',fr:'désordonnés : chacun des deux sites d’une liaison est occupé à moitié',ro:'dezordonați: fiecare dintre cele două poziții ale unei legături este ocupată pe jumătate'},
+ p_part:{ru:'частично упорядочены',en:'partly ordered',fr:'partiellement ordonnés',ro:'parțial ordonați'},
+ p_none:{ru:'положения не измерены, показаны только кислороды',en:'not measured; only the oxygens are shown',fr:'non mesurés ; seuls les oxygènes sont montrés',ro:'nemăsurați; sunt arătați doar atomii de oxigen'},
+ p_mob:{ru:'текут сквозь решётку; точки — места, где они бывают',en:'flow through the lattice; dots mark where they pass',fr:'circulent dans le réseau ; les points marquent leurs passages',ro:'curg prin rețea; punctele arată pe unde trec'},
+ p_mid:{ru:'стоят посередине между кислородами',en:'sit midway between oxygens',fr:'à mi-chemin entre les oxygènes',ro:'stau la mijloc între atomii de oxigen'},
+ src:{ru:'Источник',en:'Source',fr:'Source',ro:'Sursă'},
+ built:{ru:'Построено по опубликованным параметрам ячейки; файла структуры нет.',en:'Built from published cell parameters; there is no structure file.',fr:'Construit d’après les paramètres de maille publiés ; pas de fichier de structure.',ro:'Construită din parametrii de celulă publicați; nu există un fișier de structură.'},
+ d2o:{ru:'измерено на тяжёлой воде D₂O; плотность пересчитана на H₂O',en:'measured on heavy water D₂O; density converted to H₂O',fr:'mesuré sur l’eau lourde D₂O ; densité convertie pour H₂O',ro:'măsurată pe apă grea D₂O; densitatea este recalculată pentru H₂O'},
+ at:{ru:'при',en:'at',fr:'à',ro:'la'},
+ hint:{ru:'Тяни, чтобы повернуть; колесо или два пальца — приблизить; стрелки тоже работают.',en:'Drag to turn; wheel or two fingers to zoom; arrow keys work too.',fr:'Glisse pour tourner ; molette ou deux doigts pour zoomer ; les flèches marchent aussi.',ro:'Trage pentru a roti; rotița sau două degete pentru zoom; merg și tastele săgeți.'},
+ snap:{ru:'Показан один из допустимых вариантов: у каждой молекулы два своих протона, на каждой связи ровно один. Пунктир — водородная связь.',en:'One allowed arrangement is shown: each molecule keeps two protons and each bond carries exactly one. Dashes are hydrogen bonds.',fr:'Un arrangement permis est montré : chaque molécule garde deux protons et chaque liaison en porte exactement un. Les tirets sont les liaisons hydrogène.',ro:'Este arătată una dintre aranjările permise: fiecare moleculă își păstrează doi protoni, iar fiecare legătură poartă exact unul. Liniile întrerupte sunt legături de hidrogen.'},
+ avgn:{ru:'Непрозрачность протона — доля времени, которую он проводит на этом месте, по данным дифракции.',en:'Proton opacity is the share of time it spends on that site, from diffraction.',fr:'L’opacité d’un proton est la part du temps passée sur ce site, d’après la diffraction.',ro:'Opacitatea protonului arată fracțiunea de timp petrecută în acea poziție, după datele de difracție.'},
+ am:{ru:'Решётки нет. Это схема ближнего порядка: молекулы льда Ih сдвинуты случайно, у HDA и VHDA добавлены лишние соседи.',en:'There is no lattice. This is a sketch of short-range order: ice Ih molecules shifted at random, with extra neighbours added for HDA and VHDA.',fr:'Il n’y a pas de réseau. Voici un schéma de l’ordre local : molécules de glace Ih déplacées au hasard, avec des voisines en plus pour HDA et VHDA.',ro:'Nu există rețea. Este o schiță a ordinii la mică distanță: molecule de gheață Ih deplasate aleatoriu, cu vecini suplimentari adăugați pentru HDA și VHDA.'},
+ pt:{ru:'Точка на шкале',en:'Point on the scale',fr:'Point de l’échelle',ro:'Punct pe scală'},
+ fb:{ru:'Показан обычный лёд Ih: либо точка о нём, либо в этих условиях льда нет, и это ближайшая знакомая решётка.',en:'Ordinary ice Ih is shown: either the point is about it, or there is no ice under these conditions and this is the closest familiar lattice.',fr:'La glace Ih ordinaire est montrée : soit le point la concerne, soit il n’y a pas de glace dans ces conditions et c’est le réseau familier le plus proche.',ro:'Este arătată gheața obișnuită Ih: fie punctul se referă la ea, fie în aceste condiții nu există gheață și aceasta este cea mai apropiată rețea cunoscută.'},
+ ph:{ru:'Фармацевтика',en:'Pharmaceutics',fr:'Pharmacie',ro:'Farmaceutică'},
+ use:{ru:'применяется',en:'in use',fr:'utilisée',ro:'în uz'},aware:{ru:'учитывают',en:'taken into account',fr:'prise en compte',ro:'luată în calcul'},res:{ru:'исследуется',en:'being studied',fr:'à l’étude',ro:'în studiu'},
+ cod:{ru:'Открытая кристаллографическая база',en:'Crystallography Open Database',fr:'Crystallography Open Database',ro:'Crystallography Open Database'},
+ O:{ru:'кислород',en:'oxygen',fr:'oxygène',ro:'oxigen'},H:{ru:'водород',en:'hydrogen',fr:'hydrogène',ro:'hidrogen'},C:{ru:'углерод гостя',en:'guest carbon',fr:'carbone de l’invité',ro:'carbonul oaspetelui'},
+ N:{ru:'азот',en:'nitrogen',fr:'azote',ro:'azot'},Br:{ru:'бром',en:'bromine',fr:'brome',ro:'brom'},H2:{ru:'H₂ в пустотах',en:'H₂ in voids',fr:'H₂ dans les vides',ro:'H₂ în goluri'},Hm:{ru:'места протонов',en:'proton sites',fr:'sites des protons',ro:'poziții ale protonilor'},
+ load:{ru:'Загружаю решётки…',en:'Loading lattices…',fr:'Chargement des réseaux…',ro:'Se încarcă rețelele…'},
+ none:{ru:'Для этой точки решётки нет.',en:'There is no lattice for this point.',fr:'Pas de réseau pour ce point.',ro:'Pentru acest punct nu există rețea.'}
 };
 const EL={O:[.36,'#ffb4a6','#e2412c','#7d160b'],H:[.19,'#ffffff','#e3ebee','#8fa3ab'],C:[.3,'#a8b3b9','#4a565c','#161d21'],
   N:[.32,'#b9c9ff','#3c63d6','#13266b'],Br:[.5,'#e8b48a','#a55a28','#4a210a'],H2:[.42,'#e6f6ff','#8fd0f2','#2f7ea6'],Hm:[.16,'#ffffff','#ffe3a8','#c98a12'],
@@ -237,13 +237,13 @@ function info(pk,ctx,m){
     h+=row('cellp',esc([c[0],c[1],c[2]].map(v=>num(+v.toFixed(3))).join(' × ')+(ang?' · '+c.slice(3).map(v=>num(+v.toFixed(2))+'°').join(', '):'')));
     if(!/^am/.test(lk))h+=row('z',String(s.O.length));
     const rho=s.d2o?s.rho*18.015/20.03:s.rho;
-    if(!/^am/.test(lk)&&!['C2'].includes(lk))h+=row('rho',esc('≈ '+num(+rho.toFixed(2))+' g/cm³'.replace('g/cm³',tr({ru:'г/см³',en:'g/cm³',fr:'g/cm³'})))+(s.d2o?`<br><small>${esc(U('d2o'))}</small>`:''));
+    if(!/^am/.test(lk)&&!['C2'].includes(lk))h+=row('rho',esc('≈ '+num(+rho.toFixed(2))+' g/cm³'.replace('g/cm³',tr({ru:'г/см³',en:'g/cm³',fr:'g/cm³',ro:'g/cm³'})))+(s.d2o?`<br><small>${esc(U('d2o'))}</small>`:''));
     h+=row('prot',esc(protons(s,m||{})));
     const sr=s.src||{};
     if(s.cod){
       const au=(sr.au||[]).map(a=>a.replace(/,\s*/,' ').replace(/\s+/g,' ')).join(', ')+(sr.more?' et al.':'');
       const cl=v=>+String(v).replace(/\(.*\)/,'');
-      const meas=[sr.T&&cl(sr.T)?num(Math.round(cl(sr.T)))+' K':'',sr.P&&cl(sr.P)>200?num(+(cl(sr.P)/1e6).toFixed(2))+' '+tr({ru:'ГПа',en:'GPa',fr:'GPa'}):''].filter(Boolean).join(', ');
+      const meas=[sr.T&&cl(sr.T)?num(Math.round(cl(sr.T)))+' K':'',sr.P&&cl(sr.P)>200?num(+(cl(sr.P)/1e6).toFixed(2))+' '+tr({ru:'ГПа',en:'GPa',fr:'GPa',ro:'GPa'}):''].filter(Boolean).join(', ');
       h+=row('src',esc(au+(sr.y?' ('+sr.y+')':''))+(meas?`, ${esc(U('at'))} ${esc(meas)}`:'')+`<br><a href="https://www.crystallography.net/cod/${s.cod}.html" target="_blank" rel="noopener">COD ${s.cod}</a>`+(sr.doi?` · <a href="https://doi.org/${esc(sr.doi)}" target="_blank" rel="noopener">doi:${esc(sr.doi)}</a>`:''));
     }else if(!/^am/.test(lk))h+=row('src',esc(U('built')));
   }
@@ -293,7 +293,7 @@ function sync(){
 }
 function show(pk,ctx){
   cur=pk;const p=ICE.PH[pk]||{},lk=latKey(pk);
-  dlg.querySelector('#latH').textContent=tr(p.n||{ru:'лёд '+pk,en:'ice '+pk,fr:'glace '+pk}).replace(/^./,c=>c.toUpperCase());
+  dlg.querySelector('#latH').textContent=tr(p.n||{ru:'лёд '+pk,en:'ice '+pk,fr:'glace '+pk,ro:'gheața '+pk}).replace(/^./,c=>c.toUpperCase());
   dlg.querySelector('#latK').textContent=p.kind?tr(ICE.KIND[p.kind]):'';
   dlg.querySelector('#latK').className='lat-k'+(p.ph?' is-ph':'');
   const sel=dlg.querySelector('select');if([...sel.options].some(o=>o.value===pk))sel.value=pk;

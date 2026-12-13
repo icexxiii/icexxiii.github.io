@@ -23,7 +23,7 @@ const u={L,C,sup,range,
 };
 
 const S={},G=[],on={};
-const UI={ph:{ru:'фарма',en:'pharma',fr:'pharma'},open:{ru:'Нажми, чтобы открыть решётку в 3D',en:'Click to open the lattice in 3D',fr:'Clique pour ouvrir le réseau en 3D'}};
+const UI={ph:{ru:'фарма',en:'pharma',fr:'pharma',ro:'farma'},open:{ru:'Нажми, чтобы открыть решётку в 3D',en:'Click to open the lattice in 3D',fr:'Clique pour ouvrir le réseau en 3D',ro:'Clic pentru a deschide rețeaua în 3D'}};
 
 // Which ice lattice a point is about: named in its label or note, else the scale's default, else ordinary ice.
 const PHK=['Ih','Ic','II','III','IV','V','VI','VII','VIII','IX','X','XI','XII','XIII','XIV','XV','XVI','XVII','XVIII','XIX','XX','XXI'];
